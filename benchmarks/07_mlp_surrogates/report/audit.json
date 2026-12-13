@@ -1,0 +1,17 @@
+{
+  "tasks": 28,
+  "seeds": 32,
+  "initializations": 2,
+  "wide_cases": 71,
+  "wide_policies": 4,
+  "focused_cases": 5,
+  "focused_surrogates": 2,
+  "acquisitions": 5,
+  "reference_start_checks": 8960,
+  "paired_seed_bootstraps": 5000,
+  "trained_recovery_cases": 4,
+  "trained_recovery_blocks": 224,
+  "wide_mlp_trajectories": 508928,
+  "focused_mlp_trajectories": 89600,
+  "trained_recovery_trajectories": 28672
+}

@@ -1,0 +1,11 @@
+{
+  "targets": 27,
+  "seeds": 32,
+  "folds": 2,
+  "scenarios": 2,
+  "initializations": 2,
+  "kernels": 2,
+  "adaptive_trajectories": 27648,
+  "archived_control_trajectories": 41472,
+  "bootstrap_replicates": 5000
+}

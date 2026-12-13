@@ -1,0 +1,15 @@
+{
+  "tasks": 28,
+  "algorithms": 12,
+  "seeds": 32,
+  "pulse_scenarios": 70,
+  "policies": 4,
+  "reused_delays": 110358,
+  "matched_original_summary_rows": 840,
+  "unique_picks": true,
+  "common_prefix": true,
+  "same_exclude_defer_immediate_batch": true,
+  "week7_all_trajectories_identical": true,
+  "same_keep_hybrid_immediate_batch": true,
+  "bootstrap_repeats": 5000
+}

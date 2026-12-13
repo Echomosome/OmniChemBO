@@ -1,0 +1,13 @@
+{
+  "targets": 27,
+  "families": {
+    "suzuki": 12,
+    "aryl_amination": 15
+  },
+  "seeds": 32,
+  "policies": 5,
+  "setups": 16,
+  "trajectory_count": 69120,
+  "verified_reference_batches": 41472,
+  "paired_bootstraps": 5000
+}

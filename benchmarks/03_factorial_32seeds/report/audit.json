@@ -1,0 +1,8 @@
+{
+  "trajectories": 397824,
+  "tasks": 28,
+  "seeds": 32,
+  "same_qnei_qlognei": 46734,
+  "compared": 132608,
+  "bootstrap": 5000
+}

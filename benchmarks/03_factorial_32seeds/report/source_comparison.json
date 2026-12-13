@@ -1,0 +1,14 @@
+{
+  "ei": {
+    "identical_ordered_batches": 145040,
+    "compared_batches": 145040
+  },
+  "qnei": {
+    "identical_ordered_batches": 145040,
+    "compared_batches": 145040
+  },
+  "role_mix": {
+    "identical_ordered_batches": 145040,
+    "compared_batches": 145040
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "tasks": 28,
+  "pool_conditions": 9379,
+  "scenarios": 37,
+  "methods": 6,
+  "matched_starts": 560,
+  "trajectories": 124320,
+  "checkpoints": 870240,
+  "legacy_checkpoints_identical": 82320,
+  "checked": [
+    "NPZ and source hashes",
+    "no repeated experiments",
+    "exact injected feedback",
+    "shared initial batches",
+    "common histories give identical recommendations",
+    "random choices invariant to noise",
+    "best-found gap <= identified gap"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "tasks": 28,
+  "seeds": 32,
+  "gps": 2,
+  "initializations": 2,
+  "noise_settings": 5,
+  "policies": 5,
+  "trajectory_count": 89600,
+  "ordered_batch_fidelity": 1.0
+}

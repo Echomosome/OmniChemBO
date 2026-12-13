@@ -1,0 +1,18 @@
+{
+  "tasks": 28,
+  "pool_conditions": 9379,
+  "paired_starts": 560,
+  "trajectories": 23520,
+  "checkpoints": 164640,
+  "first_selection_diagnostics": 11200,
+  "verified": [
+    "input hashes",
+    "seed, group and visit budget coverage",
+    "paired initial and week 2 batches",
+    "matching pulse/persistent decisions through week 3",
+    "no repeated trial within budget",
+    "noise and injected outliers match plan",
+    "reference-based gap and hits",
+    "input-order invariant first week-3 posterior SD under label-only perturbation"
+  ]
+}

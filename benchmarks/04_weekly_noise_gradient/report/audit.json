@@ -1,0 +1,20 @@
+{
+  "tasks": 28,
+  "seeds": 32,
+  "trajectories": 763392,
+  "conditions": 71,
+  "matched_prefixes": true,
+  "unique_picks": true,
+  "bootstrap_seed": 20261129,
+  "bootstrap_replicates": 5000,
+  "reused_scenarios": 22,
+  "new_scenarios": 49,
+  "reused_summary_rows": 264,
+  "maximum_absolute_differences": {
+    "best_w4": 4.863888891648571e-08,
+    "best_w7": 4.9902777909949236e-08,
+    "observed": 4.9836111681855755e-08,
+    "posterior": 4.995833302601227e-08,
+    "hit1_x": 4.444444590134822e-09
+  }
+}

@@ -1,0 +1,1307 @@
+[
+  {
+    "task": "suzuki__s00",
+    "family": "suzuki",
+    "feature_count": 151,
+    "sources": {
+      "task_holdout": [
+        "suzuki__s01",
+        "suzuki__s02",
+        "suzuki__s03",
+        "suzuki__s04",
+        "suzuki__s05",
+        "suzuki__s06",
+        "suzuki__s07",
+        "suzuki__s08",
+        "suzuki__s09",
+        "suzuki__s10",
+        "suzuki__s11"
+      ],
+      "substrate_holdout": [
+        "suzuki__s04",
+        "suzuki__s05",
+        "suzuki__s07",
+        "suzuki__s08",
+        "suzuki__s10",
+        "suzuki__s11"
+      ]
+    },
+    "metrics": {
+      "task_holdout": {
+        "constant": null,
+        "ridge_prior": 0.6808155812201472,
+        "mlp_prior": 0.7332990186219368,
+        "half_mlp_prior": 0.7332990186219368,
+        "shuffled_mlp_prior": 0.07971362925511943
+      },
+      "substrate_holdout": {
+        "constant": null,
+        "ridge_prior": 0.5695490510935715,
+        "mlp_prior": 0.6107291691374166,
+        "half_mlp_prior": 0.6107291691374166,
+        "shuffled_mlp_prior": 0.0687396982708125
+      }
+    }
+  },
+  {
+    "task": "suzuki__s01",
+    "family": "suzuki",
+    "feature_count": 151,
+    "sources": {
+      "task_holdout": [
+        "suzuki__s00",
+        "suzuki__s02",
+        "suzuki__s03",
+        "suzuki__s04",
+        "suzuki__s05",
+        "suzuki__s06",
+        "suzuki__s07",
+        "suzuki__s08",
+        "suzuki__s09",
+        "suzuki__s10",
+        "suzuki__s11"
+      ],
+      "substrate_holdout": [
+        "suzuki__s03",
+        "suzuki__s05",
+        "suzuki__s06",
+        "suzuki__s08",
+        "suzuki__s09",
+        "suzuki__s11"
+      ]
+    },
+    "metrics": {
+      "task_holdout": {
+        "constant": null,
+        "ridge_prior": 0.4649362685348036,
+        "mlp_prior": 0.5326745265053873,
+        "half_mlp_prior": 0.5326745265053873,
+        "shuffled_mlp_prior": -0.0069005504854665915
+      },
+      "substrate_holdout": {
+        "constant": null,
+        "ridge_prior": 0.24002120087248777,
+        "mlp_prior": 0.3077313251818951,
+        "half_mlp_prior": 0.3077313251818951,
+        "shuffled_mlp_prior": -0.021962532329558863
+      }
+    }
+  },
+  {
+    "task": "suzuki__s02",
+    "family": "suzuki",
+    "feature_count": 151,
+    "sources": {
+      "task_holdout": [
+        "suzuki__s00",
+        "suzuki__s01",
+        "suzuki__s03",
+        "suzuki__s04",
+        "suzuki__s05",
+        "suzuki__s06",
+        "suzuki__s07",
+        "suzuki__s08",
+        "suzuki__s09",
+        "suzuki__s10",
+        "suzuki__s11"
+      ],
+      "substrate_holdout": [
+        "suzuki__s03",
+        "suzuki__s04",
+        "suzuki__s06",
+        "suzuki__s07",
+        "suzuki__s09",
+        "suzuki__s10"
+      ]
+    },
+    "metrics": {
+      "task_holdout": {
+        "constant": null,
+        "ridge_prior": 0.28283876007682207,
+        "mlp_prior": 0.2832619964737578,
+        "half_mlp_prior": 0.2832619964737578,
+        "shuffled_mlp_prior": -0.012802028249088021
+      },
+      "substrate_holdout": {
+        "constant": null,
+        "ridge_prior": 0.028609630445556613,
+        "mlp_prior": 0.015495462786792554,
+        "half_mlp_prior": 0.015495462786792554,
+        "shuffled_mlp_prior": -0.024794752936641
+      }
+    }
+  },
+  {
+    "task": "suzuki__s03",
+    "family": "suzuki",
+    "feature_count": 151,
+    "sources": {
+      "task_holdout": [
+        "suzuki__s00",
+        "suzuki__s01",
+        "suzuki__s02",
+        "suzuki__s04",
+        "suzuki__s05",
+        "suzuki__s06",
+        "suzuki__s07",
+        "suzuki__s08",
+        "suzuki__s09",
+        "suzuki__s10",
+        "suzuki__s11"
+      ],
+      "substrate_holdout": [
+        "suzuki__s01",
+        "suzuki__s02",
+        "suzuki__s07",
+        "suzuki__s08",
+        "suzuki__s10",
+        "suzuki__s11"
+      ]
+    },
+    "metrics": {
+      "task_holdout": {
+        "constant": null,
+        "ridge_prior": 0.3526814991136078,
+        "mlp_prior": 0.3562643267176445,
+        "half_mlp_prior": 0.3562643267176445,
+        "shuffled_mlp_prior": -0.010877856423077188
+      },
+      "substrate_holdout": {
+        "constant": null,
+        "ridge_prior": 0.283883898480309,
+        "mlp_prior": 0.29773570511612524,
+        "half_mlp_prior": 0.29773570511612524,
+        "shuffled_mlp_prior": 0.028436525045508178
+      }
+    }
+  },
+  {
+    "task": "suzuki__s04",
+    "family": "suzuki",
+    "feature_count": 151,
+    "sources": {
+      "task_holdout": [
+        "suzuki__s00",
+        "suzuki__s01",
+        "suzuki__s02",
+        "suzuki__s03",
+        "suzuki__s05",
+        "suzuki__s06",
+        "suzuki__s07",
+        "suzuki__s08",
+        "suzuki__s09",
+        "suzuki__s10",
+        "suzuki__s11"
+      ],
+      "substrate_holdout": [
+        "suzuki__s00",
+        "suzuki__s02",
+        "suzuki__s06",
+        "suzuki__s08",
+        "suzuki__s09",
+        "suzuki__s11"
+      ]
+    },
+    "metrics": {
+      "task_holdout": {
+        "constant": null,
+        "ridge_prior": 0.3656967226246752,
+        "mlp_prior": 0.37587963598069285,
+        "half_mlp_prior": 0.37587963598069285,
+        "shuffled_mlp_prior": 0.02550359082872332
+      },
+      "substrate_holdout": {
+        "constant": null,
+        "ridge_prior": 0.26077515572051163,
+        "mlp_prior": 0.2598451052115193,
+        "half_mlp_prior": 0.2598451052115193,
+        "shuffled_mlp_prior": 0.08926800979465575
+      }
+    }
+  },
+  {
+    "task": "suzuki__s05",
+    "family": "suzuki",
+    "feature_count": 151,
+    "sources": {
+      "task_holdout": [
+        "suzuki__s00",
+        "suzuki__s01",
+        "suzuki__s02",
+        "suzuki__s03",
+        "suzuki__s04",
+        "suzuki__s06",
+        "suzuki__s07",
+        "suzuki__s08",
+        "suzuki__s09",
+        "suzuki__s10",
+        "suzuki__s11"
+      ],
+      "substrate_holdout": [
+        "suzuki__s00",
+        "suzuki__s01",
+        "suzuki__s06",
+        "suzuki__s07",
+        "suzuki__s09",
+        "suzuki__s10"
+      ]
+    },
+    "metrics": {
+      "task_holdout": {
+        "constant": null,
+        "ridge_prior": 0.01844927783407725,
+        "mlp_prior": -0.025232351220809426,
+        "half_mlp_prior": -0.025232351220809426,
+        "shuffled_mlp_prior": -0.033776957819112205
+      },
+      "substrate_holdout": {
+        "constant": null,
+        "ridge_prior": -0.21411848949727105,
+        "mlp_prior": -0.23864277747332696,
+        "half_mlp_prior": -0.23864277747332696,
+        "shuffled_mlp_prior": -0.0332432407735454
+      }
+    }
+  },
+  {
+    "task": "suzuki__s06",
+    "family": "suzuki",
+    "feature_count": 151,
+    "sources": {
+      "task_holdout": [
+        "suzuki__s00",
+        "suzuki__s01",
+        "suzuki__s02",
+        "suzuki__s03",
+        "suzuki__s04",
+        "suzuki__s05",
+        "suzuki__s07",
+        "suzuki__s08",
+        "suzuki__s09",
+        "suzuki__s10",
+        "suzuki__s11"
+      ],
+      "substrate_holdout": [
+        "suzuki__s01",
+        "suzuki__s02",
+        "suzuki__s04",
+        "suzuki__s05",
+        "suzuki__s10",
+        "suzuki__s11"
+      ]
+    },
+    "metrics": {
+      "task_holdout": {
+        "constant": null,
+        "ridge_prior": 0.5093149806692271,
+        "mlp_prior": 0.5738724654386347,
+        "half_mlp_prior": 0.5738724654386347,
+        "shuffled_mlp_prior": -0.00495746185181925
+      },
+      "substrate_holdout": {
+        "constant": null,
+        "ridge_prior": 0.41466957749780625,
+        "mlp_prior": 0.4796788420639912,
+        "half_mlp_prior": 0.4796788420639912,
+        "shuffled_mlp_prior": 0.005918931401142714
+      }
+    }
+  },
+  {
+    "task": "suzuki__s07",
+    "family": "suzuki",
+    "feature_count": 151,
+    "sources": {
+      "task_holdout": [
+        "suzuki__s00",
+        "suzuki__s01",
+        "suzuki__s02",
+        "suzuki__s03",
+        "suzuki__s04",
+        "suzuki__s05",
+        "suzuki__s06",
+        "suzuki__s08",
+        "suzuki__s09",
+        "suzuki__s10",
+        "suzuki__s11"
+      ],
+      "substrate_holdout": [
+        "suzuki__s00",
+        "suzuki__s02",
+        "suzuki__s03",
+        "suzuki__s05",
+        "suzuki__s09",
+        "suzuki__s11"
+      ]
+    },
+    "metrics": {
+      "task_holdout": {
+        "constant": null,
+        "ridge_prior": 0.4758297171256868,
+        "mlp_prior": 0.580774726768748,
+        "half_mlp_prior": 0.580774726768748,
+        "shuffled_mlp_prior": 0.005407396234604693
+      },
+      "substrate_holdout": {
+        "constant": null,
+        "ridge_prior": 0.38198473743360123,
+        "mlp_prior": 0.4758551810909417,
+        "half_mlp_prior": 0.4758551810909417,
+        "shuffled_mlp_prior": -0.05494795134705246
+      }
+    }
+  },
+  {
+    "task": "suzuki__s08",
+    "family": "suzuki",
+    "feature_count": 151,
+    "sources": {
+      "task_holdout": [
+        "suzuki__s00",
+        "suzuki__s01",
+        "suzuki__s02",
+        "suzuki__s03",
+        "suzuki__s04",
+        "suzuki__s05",
+        "suzuki__s06",
+        "suzuki__s07",
+        "suzuki__s09",
+        "suzuki__s10",
+        "suzuki__s11"
+      ],
+      "substrate_holdout": [
+        "suzuki__s00",
+        "suzuki__s01",
+        "suzuki__s03",
+        "suzuki__s04",
+        "suzuki__s09",
+        "suzuki__s10"
+      ]
+    },
+    "metrics": {
+      "task_holdout": {
+        "constant": null,
+        "ridge_prior": 0.29043937433441963,
+        "mlp_prior": 0.2700912122875671,
+        "half_mlp_prior": 0.2700912122875671,
+        "shuffled_mlp_prior": -0.1001051620154753
+      },
+      "substrate_holdout": {
+        "constant": null,
+        "ridge_prior": 0.07362162497393313,
+        "mlp_prior": 0.09717537003337409,
+        "half_mlp_prior": 0.09717537003337409,
+        "shuffled_mlp_prior": -0.14068525548873664
+      }
+    }
+  },
+  {
+    "task": "suzuki__s09",
+    "family": "suzuki",
+    "feature_count": 151,
+    "sources": {
+      "task_holdout": [
+        "suzuki__s00",
+        "suzuki__s01",
+        "suzuki__s02",
+        "suzuki__s03",
+        "suzuki__s04",
+        "suzuki__s05",
+        "suzuki__s06",
+        "suzuki__s07",
+        "suzuki__s08",
+        "suzuki__s10",
+        "suzuki__s11"
+      ],
+      "substrate_holdout": [
+        "suzuki__s01",
+        "suzuki__s02",
+        "suzuki__s04",
+        "suzuki__s05",
+        "suzuki__s07",
+        "suzuki__s08"
+      ]
+    },
+    "metrics": {
+      "task_holdout": {
+        "constant": null,
+        "ridge_prior": 0.5711224174640374,
+        "mlp_prior": 0.6133941948796648,
+        "half_mlp_prior": 0.6133941948796648,
+        "shuffled_mlp_prior": 0.001758449098412513
+      },
+      "substrate_holdout": {
+        "constant": null,
+        "ridge_prior": 0.460494550717629,
+        "mlp_prior": 0.45871207516300794,
+        "half_mlp_prior": 0.45871207516300794,
+        "shuffled_mlp_prior": -0.035657519911158515
+      }
+    }
+  },
+  {
+    "task": "suzuki__s10",
+    "family": "suzuki",
+    "feature_count": 151,
+    "sources": {
+      "task_holdout": [
+        "suzuki__s00",
+        "suzuki__s01",
+        "suzuki__s02",
+        "suzuki__s03",
+        "suzuki__s04",
+        "suzuki__s05",
+        "suzuki__s06",
+        "suzuki__s07",
+        "suzuki__s08",
+        "suzuki__s09",
+        "suzuki__s11"
+      ],
+      "substrate_holdout": [
+        "suzuki__s00",
+        "suzuki__s02",
+        "suzuki__s03",
+        "suzuki__s05",
+        "suzuki__s06",
+        "suzuki__s08"
+      ]
+    },
+    "metrics": {
+      "task_holdout": {
+        "constant": null,
+        "ridge_prior": 0.47816252271989473,
+        "mlp_prior": 0.5340868603445177,
+        "half_mlp_prior": 0.5340868603445177,
+        "shuffled_mlp_prior": 0.13299647016520827
+      },
+      "substrate_holdout": {
+        "constant": null,
+        "ridge_prior": 0.32393611592496463,
+        "mlp_prior": 0.3424980896917766,
+        "half_mlp_prior": 0.3424980896917766,
+        "shuffled_mlp_prior": 0.0820295903202579
+      }
+    }
+  },
+  {
+    "task": "suzuki__s11",
+    "family": "suzuki",
+    "feature_count": 151,
+    "sources": {
+      "task_holdout": [
+        "suzuki__s00",
+        "suzuki__s01",
+        "suzuki__s02",
+        "suzuki__s03",
+        "suzuki__s04",
+        "suzuki__s05",
+        "suzuki__s06",
+        "suzuki__s07",
+        "suzuki__s08",
+        "suzuki__s09",
+        "suzuki__s10"
+      ],
+      "substrate_holdout": [
+        "suzuki__s00",
+        "suzuki__s01",
+        "suzuki__s03",
+        "suzuki__s04",
+        "suzuki__s06",
+        "suzuki__s07"
+      ]
+    },
+    "metrics": {
+      "task_holdout": {
+        "constant": null,
+        "ridge_prior": 0.31884816592707893,
+        "mlp_prior": 0.3309460174043694,
+        "half_mlp_prior": 0.3309460174043694,
+        "shuffled_mlp_prior": -0.043314218240698255
+      },
+      "substrate_holdout": {
+        "constant": null,
+        "ridge_prior": 0.10183391944982353,
+        "mlp_prior": 0.11354775778441756,
+        "half_mlp_prior": 0.11354775778441756,
+        "shuffled_mlp_prior": -0.02866134455943494
+      }
+    }
+  },
+  {
+    "task": "aryl_amination__s00",
+    "family": "aryl_amination",
+    "feature_count": 149,
+    "sources": {
+      "task_holdout": [
+        "aryl_amination__s01",
+        "aryl_amination__s02",
+        "aryl_amination__s03",
+        "aryl_amination__s04",
+        "aryl_amination__s05",
+        "aryl_amination__s06",
+        "aryl_amination__s07",
+        "aryl_amination__s08",
+        "aryl_amination__s09",
+        "aryl_amination__s10",
+        "aryl_amination__s11",
+        "aryl_amination__s12",
+        "aryl_amination__s13",
+        "aryl_amination__s14"
+      ],
+      "substrate_holdout": [
+        "aryl_amination__s02",
+        "aryl_amination__s03",
+        "aryl_amination__s04",
+        "aryl_amination__s05",
+        "aryl_amination__s06",
+        "aryl_amination__s07",
+        "aryl_amination__s10",
+        "aryl_amination__s11",
+        "aryl_amination__s12"
+      ]
+    },
+    "metrics": {
+      "task_holdout": {
+        "constant": null,
+        "ridge_prior": 0.8667644958419771,
+        "mlp_prior": 0.9080516668508481,
+        "half_mlp_prior": 0.9080516668508481,
+        "shuffled_mlp_prior": -0.006018450581626419
+      },
+      "substrate_holdout": {
+        "constant": null,
+        "ridge_prior": 0.8452362085371543,
+        "mlp_prior": 0.8652344476121879,
+        "half_mlp_prior": 0.8652344476121879,
+        "shuffled_mlp_prior": 0.07102723890247346
+      }
+    }
+  },
+  {
+    "task": "aryl_amination__s01",
+    "family": "aryl_amination",
+    "feature_count": 149,
+    "sources": {
+      "task_holdout": [
+        "aryl_amination__s00",
+        "aryl_amination__s02",
+        "aryl_amination__s03",
+        "aryl_amination__s04",
+        "aryl_amination__s05",
+        "aryl_amination__s06",
+        "aryl_amination__s07",
+        "aryl_amination__s08",
+        "aryl_amination__s09",
+        "aryl_amination__s10",
+        "aryl_amination__s11",
+        "aryl_amination__s12",
+        "aryl_amination__s13",
+        "aryl_amination__s14"
+      ],
+      "substrate_holdout": [
+        "aryl_amination__s02",
+        "aryl_amination__s03",
+        "aryl_amination__s04",
+        "aryl_amination__s05",
+        "aryl_amination__s06",
+        "aryl_amination__s07",
+        "aryl_amination__s10",
+        "aryl_amination__s11",
+        "aryl_amination__s12"
+      ]
+    },
+    "metrics": {
+      "task_holdout": {
+        "constant": null,
+        "ridge_prior": 0.7827797025331701,
+        "mlp_prior": 0.8601331000447757,
+        "half_mlp_prior": 0.8601331000447757,
+        "shuffled_mlp_prior": 0.1140150938086632
+      },
+      "substrate_holdout": {
+        "constant": null,
+        "ridge_prior": 0.7389860910762552,
+        "mlp_prior": 0.7925651336352205,
+        "half_mlp_prior": 0.7925651336352205,
+        "shuffled_mlp_prior": 0.09008649121676303
+      }
+    }
+  },
+  {
+    "task": "aryl_amination__s02",
+    "family": "aryl_amination",
+    "feature_count": 149,
+    "sources": {
+      "task_holdout": [
+        "aryl_amination__s00",
+        "aryl_amination__s01",
+        "aryl_amination__s03",
+        "aryl_amination__s04",
+        "aryl_amination__s05",
+        "aryl_amination__s06",
+        "aryl_amination__s07",
+        "aryl_amination__s08",
+        "aryl_amination__s09",
+        "aryl_amination__s10",
+        "aryl_amination__s11",
+        "aryl_amination__s12",
+        "aryl_amination__s13",
+        "aryl_amination__s14"
+      ],
+      "substrate_holdout": [
+        "aryl_amination__s00",
+        "aryl_amination__s01",
+        "aryl_amination__s05",
+        "aryl_amination__s06",
+        "aryl_amination__s07",
+        "aryl_amination__s08",
+        "aryl_amination__s09",
+        "aryl_amination__s10",
+        "aryl_amination__s11",
+        "aryl_amination__s12",
+        "aryl_amination__s13",
+        "aryl_amination__s14"
+      ]
+    },
+    "metrics": {
+      "task_holdout": {
+        "constant": null,
+        "ridge_prior": 0.8210486635027832,
+        "mlp_prior": 0.9112364443837302,
+        "half_mlp_prior": 0.9112364443837302,
+        "shuffled_mlp_prior": -0.03946938274386873
+      },
+      "substrate_holdout": {
+        "constant": null,
+        "ridge_prior": 0.8185285918724863,
+        "mlp_prior": 0.9026183733374715,
+        "half_mlp_prior": 0.9026183733374715,
+        "shuffled_mlp_prior": -0.056498779829449154
+      }
+    }
+  },
+  {
+    "task": "aryl_amination__s03",
+    "family": "aryl_amination",
+    "feature_count": 149,
+    "sources": {
+      "task_holdout": [
+        "aryl_amination__s00",
+        "aryl_amination__s01",
+        "aryl_amination__s02",
+        "aryl_amination__s04",
+        "aryl_amination__s05",
+        "aryl_amination__s06",
+        "aryl_amination__s07",
+        "aryl_amination__s08",
+        "aryl_amination__s09",
+        "aryl_amination__s10",
+        "aryl_amination__s11",
+        "aryl_amination__s12",
+        "aryl_amination__s13",
+        "aryl_amination__s14"
+      ],
+      "substrate_holdout": [
+        "aryl_amination__s00",
+        "aryl_amination__s01",
+        "aryl_amination__s05",
+        "aryl_amination__s06",
+        "aryl_amination__s07",
+        "aryl_amination__s08",
+        "aryl_amination__s09",
+        "aryl_amination__s10",
+        "aryl_amination__s11",
+        "aryl_amination__s12",
+        "aryl_amination__s13",
+        "aryl_amination__s14"
+      ]
+    },
+    "metrics": {
+      "task_holdout": {
+        "constant": null,
+        "ridge_prior": 0.14802249266836576,
+        "mlp_prior": 0.20879252790416292,
+        "half_mlp_prior": 0.20879252790416292,
+        "shuffled_mlp_prior": 0.06367060388940193
+      },
+      "substrate_holdout": {
+        "constant": null,
+        "ridge_prior": 0.15574621249053505,
+        "mlp_prior": 0.2197236682957494,
+        "half_mlp_prior": 0.2197236682957494,
+        "shuffled_mlp_prior": 0.03495006592365248
+      }
+    }
+  },
+  {
+    "task": "aryl_amination__s04",
+    "family": "aryl_amination",
+    "feature_count": 149,
+    "sources": {
+      "task_holdout": [
+        "aryl_amination__s00",
+        "aryl_amination__s01",
+        "aryl_amination__s02",
+        "aryl_amination__s03",
+        "aryl_amination__s05",
+        "aryl_amination__s06",
+        "aryl_amination__s07",
+        "aryl_amination__s08",
+        "aryl_amination__s09",
+        "aryl_amination__s10",
+        "aryl_amination__s11",
+        "aryl_amination__s12",
+        "aryl_amination__s13",
+        "aryl_amination__s14"
+      ],
+      "substrate_holdout": [
+        "aryl_amination__s00",
+        "aryl_amination__s01",
+        "aryl_amination__s05",
+        "aryl_amination__s06",
+        "aryl_amination__s07",
+        "aryl_amination__s08",
+        "aryl_amination__s09",
+        "aryl_amination__s10",
+        "aryl_amination__s11",
+        "aryl_amination__s12",
+        "aryl_amination__s13",
+        "aryl_amination__s14"
+      ]
+    },
+    "metrics": {
+      "task_holdout": {
+        "constant": null,
+        "ridge_prior": 0.8049760327426805,
+        "mlp_prior": 0.868835782669269,
+        "half_mlp_prior": 0.868835782669269,
+        "shuffled_mlp_prior": -0.0074385809987969655
+      },
+      "substrate_holdout": {
+        "constant": null,
+        "ridge_prior": 0.8079317689301819,
+        "mlp_prior": 0.8639837969307612,
+        "half_mlp_prior": 0.8639837969307612,
+        "shuffled_mlp_prior": -0.02149104564222153
+      }
+    }
+  },
+  {
+    "task": "aryl_amination__s05",
+    "family": "aryl_amination",
+    "feature_count": 149,
+    "sources": {
+      "task_holdout": [
+        "aryl_amination__s00",
+        "aryl_amination__s01",
+        "aryl_amination__s02",
+        "aryl_amination__s03",
+        "aryl_amination__s04",
+        "aryl_amination__s06",
+        "aryl_amination__s07",
+        "aryl_amination__s08",
+        "aryl_amination__s09",
+        "aryl_amination__s10",
+        "aryl_amination__s11",
+        "aryl_amination__s12",
+        "aryl_amination__s13",
+        "aryl_amination__s14"
+      ],
+      "substrate_holdout": [
+        "aryl_amination__s00",
+        "aryl_amination__s01",
+        "aryl_amination__s02",
+        "aryl_amination__s03",
+        "aryl_amination__s04",
+        "aryl_amination__s08",
+        "aryl_amination__s09",
+        "aryl_amination__s10",
+        "aryl_amination__s11",
+        "aryl_amination__s12",
+        "aryl_amination__s13",
+        "aryl_amination__s14"
+      ]
+    },
+    "metrics": {
+      "task_holdout": {
+        "constant": null,
+        "ridge_prior": 0.8028191775440707,
+        "mlp_prior": 0.873843204166894,
+        "half_mlp_prior": 0.873843204166894,
+        "shuffled_mlp_prior": -0.07255574155221733
+      },
+      "substrate_holdout": {
+        "constant": null,
+        "ridge_prior": 0.7874074578159107,
+        "mlp_prior": 0.8579622194220428,
+        "half_mlp_prior": 0.8579622194220428,
+        "shuffled_mlp_prior": -0.11591791616612859
+      }
+    }
+  },
+  {
+    "task": "aryl_amination__s06",
+    "family": "aryl_amination",
+    "feature_count": 149,
+    "sources": {
+      "task_holdout": [
+        "aryl_amination__s00",
+        "aryl_amination__s01",
+        "aryl_amination__s02",
+        "aryl_amination__s03",
+        "aryl_amination__s04",
+        "aryl_amination__s05",
+        "aryl_amination__s07",
+        "aryl_amination__s08",
+        "aryl_amination__s09",
+        "aryl_amination__s10",
+        "aryl_amination__s11",
+        "aryl_amination__s12",
+        "aryl_amination__s13",
+        "aryl_amination__s14"
+      ],
+      "substrate_holdout": [
+        "aryl_amination__s00",
+        "aryl_amination__s01",
+        "aryl_amination__s02",
+        "aryl_amination__s03",
+        "aryl_amination__s04",
+        "aryl_amination__s08",
+        "aryl_amination__s09",
+        "aryl_amination__s10",
+        "aryl_amination__s11",
+        "aryl_amination__s12",
+        "aryl_amination__s13",
+        "aryl_amination__s14"
+      ]
+    },
+    "metrics": {
+      "task_holdout": {
+        "constant": null,
+        "ridge_prior": 0.2265436222971075,
+        "mlp_prior": 0.29298938605085434,
+        "half_mlp_prior": 0.29298938605085434,
+        "shuffled_mlp_prior": -0.033028102061636005
+      },
+      "substrate_holdout": {
+        "constant": null,
+        "ridge_prior": 0.22149286174553065,
+        "mlp_prior": 0.28714328866481287,
+        "half_mlp_prior": 0.28714328866481287,
+        "shuffled_mlp_prior": -0.041636254936950445
+      }
+    }
+  },
+  {
+    "task": "aryl_amination__s07",
+    "family": "aryl_amination",
+    "feature_count": 149,
+    "sources": {
+      "task_holdout": [
+        "aryl_amination__s00",
+        "aryl_amination__s01",
+        "aryl_amination__s02",
+        "aryl_amination__s03",
+        "aryl_amination__s04",
+        "aryl_amination__s05",
+        "aryl_amination__s06",
+        "aryl_amination__s08",
+        "aryl_amination__s09",
+        "aryl_amination__s10",
+        "aryl_amination__s11",
+        "aryl_amination__s12",
+        "aryl_amination__s13",
+        "aryl_amination__s14"
+      ],
+      "substrate_holdout": [
+        "aryl_amination__s00",
+        "aryl_amination__s01",
+        "aryl_amination__s02",
+        "aryl_amination__s03",
+        "aryl_amination__s04",
+        "aryl_amination__s08",
+        "aryl_amination__s09",
+        "aryl_amination__s10",
+        "aryl_amination__s11",
+        "aryl_amination__s12",
+        "aryl_amination__s13",
+        "aryl_amination__s14"
+      ]
+    },
+    "metrics": {
+      "task_holdout": {
+        "constant": null,
+        "ridge_prior": 0.7795575393811955,
+        "mlp_prior": 0.8470320989717373,
+        "half_mlp_prior": 0.8470320989717373,
+        "shuffled_mlp_prior": -0.0574105729578825
+      },
+      "substrate_holdout": {
+        "constant": null,
+        "ridge_prior": 0.76331337406076,
+        "mlp_prior": 0.8260217088887153,
+        "half_mlp_prior": 0.8260217088887153,
+        "shuffled_mlp_prior": -0.07034355558542645
+      }
+    }
+  },
+  {
+    "task": "aryl_amination__s08",
+    "family": "aryl_amination",
+    "feature_count": 149,
+    "sources": {
+      "task_holdout": [
+        "aryl_amination__s00",
+        "aryl_amination__s01",
+        "aryl_amination__s02",
+        "aryl_amination__s03",
+        "aryl_amination__s04",
+        "aryl_amination__s05",
+        "aryl_amination__s06",
+        "aryl_amination__s07",
+        "aryl_amination__s09",
+        "aryl_amination__s10",
+        "aryl_amination__s11",
+        "aryl_amination__s12",
+        "aryl_amination__s13",
+        "aryl_amination__s14"
+      ],
+      "substrate_holdout": [
+        "aryl_amination__s02",
+        "aryl_amination__s03",
+        "aryl_amination__s04",
+        "aryl_amination__s05",
+        "aryl_amination__s06",
+        "aryl_amination__s07",
+        "aryl_amination__s10",
+        "aryl_amination__s11",
+        "aryl_amination__s12"
+      ]
+    },
+    "metrics": {
+      "task_holdout": {
+        "constant": null,
+        "ridge_prior": 0.8716825933854793,
+        "mlp_prior": 0.9246717486343626,
+        "half_mlp_prior": 0.9246717486343626,
+        "shuffled_mlp_prior": -0.04583193110889974
+      },
+      "substrate_holdout": {
+        "constant": null,
+        "ridge_prior": 0.8563018008856402,
+        "mlp_prior": 0.8853957148332006,
+        "half_mlp_prior": 0.8853957148332006,
+        "shuffled_mlp_prior": 0.059748538426101276
+      }
+    }
+  },
+  {
+    "task": "aryl_amination__s09",
+    "family": "aryl_amination",
+    "feature_count": 149,
+    "sources": {
+      "task_holdout": [
+        "aryl_amination__s00",
+        "aryl_amination__s01",
+        "aryl_amination__s02",
+        "aryl_amination__s03",
+        "aryl_amination__s04",
+        "aryl_amination__s05",
+        "aryl_amination__s06",
+        "aryl_amination__s07",
+        "aryl_amination__s08",
+        "aryl_amination__s10",
+        "aryl_amination__s11",
+        "aryl_amination__s12",
+        "aryl_amination__s13",
+        "aryl_amination__s14"
+      ],
+      "substrate_holdout": [
+        "aryl_amination__s02",
+        "aryl_amination__s03",
+        "aryl_amination__s04",
+        "aryl_amination__s05",
+        "aryl_amination__s06",
+        "aryl_amination__s07",
+        "aryl_amination__s10",
+        "aryl_amination__s11",
+        "aryl_amination__s12"
+      ]
+    },
+    "metrics": {
+      "task_holdout": {
+        "constant": null,
+        "ridge_prior": 0.4156504086538334,
+        "mlp_prior": 0.4877022582386629,
+        "half_mlp_prior": 0.4877022582386629,
+        "shuffled_mlp_prior": -0.0668300861826297
+      },
+      "substrate_holdout": {
+        "constant": null,
+        "ridge_prior": 0.4452140748758132,
+        "mlp_prior": 0.5432526827521156,
+        "half_mlp_prior": 0.5432526827521156,
+        "shuffled_mlp_prior": -0.010994422843331814
+      }
+    }
+  },
+  {
+    "task": "aryl_amination__s10",
+    "family": "aryl_amination",
+    "feature_count": 149,
+    "sources": {
+      "task_holdout": [
+        "aryl_amination__s00",
+        "aryl_amination__s01",
+        "aryl_amination__s02",
+        "aryl_amination__s03",
+        "aryl_amination__s04",
+        "aryl_amination__s05",
+        "aryl_amination__s06",
+        "aryl_amination__s07",
+        "aryl_amination__s08",
+        "aryl_amination__s09",
+        "aryl_amination__s11",
+        "aryl_amination__s12",
+        "aryl_amination__s13",
+        "aryl_amination__s14"
+      ],
+      "substrate_holdout": [
+        "aryl_amination__s00",
+        "aryl_amination__s01",
+        "aryl_amination__s02",
+        "aryl_amination__s03",
+        "aryl_amination__s04",
+        "aryl_amination__s05",
+        "aryl_amination__s06",
+        "aryl_amination__s07",
+        "aryl_amination__s08",
+        "aryl_amination__s09",
+        "aryl_amination__s13",
+        "aryl_amination__s14"
+      ]
+    },
+    "metrics": {
+      "task_holdout": {
+        "constant": null,
+        "ridge_prior": 0.7934999615758092,
+        "mlp_prior": 0.8356199942027135,
+        "half_mlp_prior": 0.8356199942027135,
+        "shuffled_mlp_prior": -0.027421789733662764
+      },
+      "substrate_holdout": {
+        "constant": null,
+        "ridge_prior": 0.7825673951206922,
+        "mlp_prior": 0.8173463871517013,
+        "half_mlp_prior": 0.8173463871517013,
+        "shuffled_mlp_prior": -0.05669788733586679
+      }
+    }
+  },
+  {
+    "task": "aryl_amination__s11",
+    "family": "aryl_amination",
+    "feature_count": 149,
+    "sources": {
+      "task_holdout": [
+        "aryl_amination__s00",
+        "aryl_amination__s01",
+        "aryl_amination__s02",
+        "aryl_amination__s03",
+        "aryl_amination__s04",
+        "aryl_amination__s05",
+        "aryl_amination__s06",
+        "aryl_amination__s07",
+        "aryl_amination__s08",
+        "aryl_amination__s09",
+        "aryl_amination__s10",
+        "aryl_amination__s12",
+        "aryl_amination__s13",
+        "aryl_amination__s14"
+      ],
+      "substrate_holdout": [
+        "aryl_amination__s00",
+        "aryl_amination__s01",
+        "aryl_amination__s02",
+        "aryl_amination__s03",
+        "aryl_amination__s04",
+        "aryl_amination__s05",
+        "aryl_amination__s06",
+        "aryl_amination__s07",
+        "aryl_amination__s08",
+        "aryl_amination__s09",
+        "aryl_amination__s13",
+        "aryl_amination__s14"
+      ]
+    },
+    "metrics": {
+      "task_holdout": {
+        "constant": null,
+        "ridge_prior": 0.4535413581013582,
+        "mlp_prior": 0.5166129295082716,
+        "half_mlp_prior": 0.5166129295082716,
+        "shuffled_mlp_prior": -0.08151414826777616
+      },
+      "substrate_holdout": {
+        "constant": null,
+        "ridge_prior": 0.4455376065073463,
+        "mlp_prior": 0.5013743969537758,
+        "half_mlp_prior": 0.5013743969537758,
+        "shuffled_mlp_prior": -0.095094078344696
+      }
+    }
+  },
+  {
+    "task": "aryl_amination__s12",
+    "family": "aryl_amination",
+    "feature_count": 149,
+    "sources": {
+      "task_holdout": [
+        "aryl_amination__s00",
+        "aryl_amination__s01",
+        "aryl_amination__s02",
+        "aryl_amination__s03",
+        "aryl_amination__s04",
+        "aryl_amination__s05",
+        "aryl_amination__s06",
+        "aryl_amination__s07",
+        "aryl_amination__s08",
+        "aryl_amination__s09",
+        "aryl_amination__s10",
+        "aryl_amination__s11",
+        "aryl_amination__s13",
+        "aryl_amination__s14"
+      ],
+      "substrate_holdout": [
+        "aryl_amination__s00",
+        "aryl_amination__s01",
+        "aryl_amination__s02",
+        "aryl_amination__s03",
+        "aryl_amination__s04",
+        "aryl_amination__s05",
+        "aryl_amination__s06",
+        "aryl_amination__s07",
+        "aryl_amination__s08",
+        "aryl_amination__s09",
+        "aryl_amination__s13",
+        "aryl_amination__s14"
+      ]
+    },
+    "metrics": {
+      "task_holdout": {
+        "constant": null,
+        "ridge_prior": 0.7522393829272229,
+        "mlp_prior": 0.8273509810144872,
+        "half_mlp_prior": 0.8273509810144872,
+        "shuffled_mlp_prior": 0.028259201771063006
+      },
+      "substrate_holdout": {
+        "constant": null,
+        "ridge_prior": 0.7439533857413334,
+        "mlp_prior": 0.8179765437874611,
+        "half_mlp_prior": 0.8179765437874611,
+        "shuffled_mlp_prior": -0.004992971315977868
+      }
+    }
+  },
+  {
+    "task": "aryl_amination__s13",
+    "family": "aryl_amination",
+    "feature_count": 149,
+    "sources": {
+      "task_holdout": [
+        "aryl_amination__s00",
+        "aryl_amination__s01",
+        "aryl_amination__s02",
+        "aryl_amination__s03",
+        "aryl_amination__s04",
+        "aryl_amination__s05",
+        "aryl_amination__s06",
+        "aryl_amination__s07",
+        "aryl_amination__s08",
+        "aryl_amination__s09",
+        "aryl_amination__s10",
+        "aryl_amination__s11",
+        "aryl_amination__s12",
+        "aryl_amination__s14"
+      ],
+      "substrate_holdout": [
+        "aryl_amination__s02",
+        "aryl_amination__s03",
+        "aryl_amination__s04",
+        "aryl_amination__s05",
+        "aryl_amination__s06",
+        "aryl_amination__s07",
+        "aryl_amination__s10",
+        "aryl_amination__s11",
+        "aryl_amination__s12"
+      ]
+    },
+    "metrics": {
+      "task_holdout": {
+        "constant": null,
+        "ridge_prior": 0.836942161090288,
+        "mlp_prior": 0.8631968375170298,
+        "half_mlp_prior": 0.8631968375170298,
+        "shuffled_mlp_prior": -0.00822349997676836
+      },
+      "substrate_holdout": {
+        "constant": null,
+        "ridge_prior": 0.8092370077067429,
+        "mlp_prior": 0.8225557645292962,
+        "half_mlp_prior": 0.8225557645292962,
+        "shuffled_mlp_prior": 0.07898381827952512
+      }
+    }
+  },
+  {
+    "task": "aryl_amination__s14",
+    "family": "aryl_amination",
+    "feature_count": 149,
+    "sources": {
+      "task_holdout": [
+        "aryl_amination__s00",
+        "aryl_amination__s01",
+        "aryl_amination__s02",
+        "aryl_amination__s03",
+        "aryl_amination__s04",
+        "aryl_amination__s05",
+        "aryl_amination__s06",
+        "aryl_amination__s07",
+        "aryl_amination__s08",
+        "aryl_amination__s09",
+        "aryl_amination__s10",
+        "aryl_amination__s11",
+        "aryl_amination__s12",
+        "aryl_amination__s13"
+      ],
+      "substrate_holdout": [
+        "aryl_amination__s02",
+        "aryl_amination__s03",
+        "aryl_amination__s04",
+        "aryl_amination__s05",
+        "aryl_amination__s06",
+        "aryl_amination__s07",
+        "aryl_amination__s10",
+        "aryl_amination__s11",
+        "aryl_amination__s12"
+      ]
+    },
+    "metrics": {
+      "task_holdout": {
+        "constant": null,
+        "ridge_prior": 0.7725358806897497,
+        "mlp_prior": 0.8611846084983651,
+        "half_mlp_prior": 0.8611846084983651,
+        "shuffled_mlp_prior": 0.004310893598461896
+      },
+      "substrate_holdout": {
+        "constant": null,
+        "ridge_prior": 0.7353190490083381,
+        "mlp_prior": 0.8075830828309403,
+        "half_mlp_prior": 0.8075830828309403,
+        "shuffled_mlp_prior": 0.0928890375333152
+      }
+    }
+  }
+]
