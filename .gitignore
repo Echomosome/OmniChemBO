@@ -1,0 +1,32 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+.venv*/
+venv/
+env/
+
+# Local runtime state & raw trajectory dumps
+workbench/**/workbench_data/
+workbench/**/results_benchmark_v2/
+workbench/**/v10_results/
+workbench/**/v12_results/
+benchmarks/*/raw/
+benchmarks/*/tasks/
+benchmarks/10_external_amide_hte/data/all_HTE_with_condition.csv
+*.ckpt
+*.pt
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.tmp
