@@ -1,0 +1,14 @@
+{
+  "factors": [
+    "Ligand_SMILES",
+    "Base_SMILES",
+    "Concentration",
+    "Temp_C"
+  ],
+  "group_col": "Ligand_SMILES",
+  "block_col": "Base_SMILES",
+  "categorical": [
+    "Ligand_SMILES",
+    "Base_SMILES"
+  ]
+}

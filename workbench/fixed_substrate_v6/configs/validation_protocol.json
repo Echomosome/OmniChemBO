@@ -1,0 +1,55 @@
+{
+  "created_before_validation": true,
+  "methods": [
+    "nature_dft",
+    "nature_ohe",
+    "gp_qlog_dft",
+    "gp_qlog",
+    "gp_gibbon",
+    "gp_rollout",
+    "gp_pool_qnei",
+    "fusion_rank",
+    "fusion_rollout",
+    "tabpfn_fusion_cascade"
+  ],
+  "tasks": [
+    "suzuki",
+    "bh_a",
+    "bh_b",
+    "bh_c",
+    "bh_d",
+    "bh_e"
+  ],
+  "seeds": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109
+  ],
+  "selection_metric": "equal-task mean R; failures disqualify from default",
+  "reference_pool": [
+    "nature_ohe",
+    "gp_qlog",
+    "gp_gibbon"
+  ],
+  "fusion_pool": [
+    "fusion_rank",
+    "fusion_rollout",
+    "tabpfn_fusion_cascade"
+  ],
+  "single_model_controls": [
+    "gp_rollout",
+    "gp_pool_qnei"
+  ],
+  "dft_controls": [
+    "nature_dft",
+    "gp_qlog_dft"
+  ],
+  "selection_rule": "Choose one reference and one fusion by lowest validation R in their prespecified pools. Reserve raw single-model controls for descriptive evaluation, and report them if they outperform the reference. Heldout results cannot change selected comparison or tune parameters."
+}

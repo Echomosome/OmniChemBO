@@ -1,0 +1,30 @@
+{
+  "release": "electrode_optimizer_v2",
+  "date": "2026-09-19",
+  "default_method": "onehot_qlog",
+  "default_protocol": "nonlead_equal15",
+  "prebenchmark_runs": 555,
+  "prebenchmark_failures": 0,
+  "tests_passed": 18,
+  "measured_electrochemistry_runs": 0,
+  "files": {
+    "lab_opt/space.py": "6728c3915678b0f4bdb6b3fce3d15bd824c918638dce8000dfbeee35c6a66f79",
+    "lab_opt/__init__.py": "f61c2ebf14ced3e173933976cb15e11d24669d39f1a4eb3746695a0ccb599f8b",
+    "lab_opt/datasets.py": "8dfa223ba1ddcb47de7ff24fef88ae801c1402d1b085fa02dbcadde484aef3b1",
+    "lab_opt/optimizer.py": "f36ad75cc6b84629c9aa32ccb733116d5beae7cc6d373ceb3bc0ad9cdd5f0314",
+    "lab_opt/models.py": "bafa697a8f71c3fd10fa2e75edd9b06f62b231cc7867e82065f03944d48e5476",
+    "lab_opt/benchmark.py": "9c6d2275655747ea85cb9efc100f347a88d8a00fd65274fdc56cff89f0566e2e",
+    "lab_opt/protocol.py": "e422bf6898de79fec9931be52b361ec05dce62a2107182c3125ef15c2307551d",
+    "lab_opt/cli.py": "c2f6e4e52ce7ac71d1caaf9c9ad0de0131896bd2a8d2ebf051754fff3afabc44",
+    "configs/lab/nonlead_equal15.json": "af2749163884a2aec44d5407d4f93adc0f38382ff94105daa88868a99ece2fbc",
+    "configs/lab/nonlead_equal15_modules.json": "672a21c7e2bac406887fb0f3aeb7f1dba23f27685bf294cd908a3ec0974214f6",
+    "configs/lab/nonlead_q5.json": "cff141bf3c6aa9c2031291194dec66b78542121f8a8a94d0ef77f1083df9d68d",
+    "configs/lab/nonlead_q5_matched15.json": "ef2f789a35a513a3024b58cdc952f6f2ca655a1956cad655e8cc2b6e80c809e7",
+    "configs/lab/nonlead_global15_modules.json": "74a57a96d5a51aa048a935a24105e4ecf34548167c83dbeb701fb66878ef7b6e",
+    "configs/lab/all108_global15.json": "e9fcb6f7617357cba238ccd9c2628d71461f1cea74c90bfbf1785e766ea958fc",
+    "configs/lab/nonlead_equal15_long75.json": "21434eb3aa4ed11fccc013382b2889db0ec1265fc197abe0229a0a5612fd9b76",
+    "configs/lab/nonlead_global15.json": "2ac8df2ec56b6f20128bef090765d4210976d5220304251f1d2c8f65920690ae",
+    "configs/lab/nonlead_equal15_local.json": "788c1787016e09ed5c05f6724349e9703fc54b944aec310ad00a7194e59791c1",
+    "configs/lab/iteration_plan.json": "c708152b87d91e11f72003fa49aaa6b2535ee0d7b8c16af0f5044fbc6a43e30c"
+  }
+}

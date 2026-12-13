@@ -1,0 +1,9 @@
+{
+  "id": "dft_signed_qlog",
+  "name": "DFT / 描述符 · Signed GP · qLogNEI",
+  "backend": "unified",
+  "method": "signed_qlog",
+  "encoding": "dft",
+  "settings": {},
+  "version": 1
+}

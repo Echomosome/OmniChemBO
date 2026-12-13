@@ -1,0 +1,12 @@
+# Exact package versions used for v4 CPU experiments; Python 3.12.
+# torch CPU/local build suffix differs by wheel channel; tested build is 2.8.0+cpu.
+# Windows execution has not been tested. No TabPFN weights are required.
+numpy==2.3.5
+pandas==2.2.3
+scipy==1.17.0
+scikit-learn==1.8.0
+matplotlib==3.10.8
+torch==2.8.0
+gpytorch==1.14
+botorch==0.15.1
+pytest==8.4.2

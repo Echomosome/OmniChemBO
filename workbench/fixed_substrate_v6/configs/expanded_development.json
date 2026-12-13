@@ -1,0 +1,51 @@
+{
+  "stage": "development_expanded",
+  "selection_basis": "screen_v0 + screen_v1, identical six tasks and seeds 0–4; top raw reference plus alternative existing information acquisition, strongest raw standalone policies, leading rank fusion, rollout fusion and TabPFN cascade.",
+  "methods": [
+    "nature_dft",
+    "nature_ohe",
+    "gp_qlog_dft",
+    "gp_qlog",
+    "gp_gibbon",
+    "gp_rollout",
+    "gp_pool_qnei",
+    "fusion_rank",
+    "fusion_rollout",
+    "tabpfn_fusion_cascade"
+  ],
+  "tasks": [
+    "suzuki",
+    "bh_a",
+    "bh_b",
+    "bh_c",
+    "bh_d",
+    "bh_e"
+  ],
+  "new_seeds": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "combine_with_screen_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "heldout_used": false,
+  "stopping_rule": "After expanded development, validate selected configurations on seeds 100–109. No further parameter search on holdout.",
+  "implementation_maintenance": "Aligned omitted-method API default with final selection config; capped future rollout budget at remaining candidates. Explicit-method benchmarks here have ample remaining candidates, so decisions are unchanged; checked against saved full runs."
+}

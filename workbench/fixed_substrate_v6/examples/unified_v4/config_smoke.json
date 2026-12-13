@@ -1,0 +1,7 @@
+{
+  "initial_n": 3,
+  "batch_size": 3,
+  "allocation": "equal",
+  "fit_steps": 3,
+  "mc_samples": 8
+}

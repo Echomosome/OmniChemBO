@@ -1,0 +1,19 @@
+Recorded functional check, 2026-10-04.
+Command (executed exactly once by the space/metrics implementation agent):
+/workspace/scratch/c75bca6413b2/.venv-v7-rebuild/bin/python -m unittest discover -s tests_rebuild -p test_space_metrics.py -v
+
+Console output retained from that run:
+test_grouping_constraint_is_not_just_tube_count (test_space_metrics.SpaceMetricsTests.test_grouping_constraint_is_not_just_tube_count) ... ok
+test_hv_union_and_pareto (test_space_metrics.SpaceMetricsTests.test_hv_union_and_pareto) ... ok
+test_initial_designs_coverage_and_reproducibility (test_space_metrics.SpaceMetricsTests.test_initial_designs_coverage_and_reproducibility) ... ok
+test_space_shape_and_encoding (test_space_metrics.SpaceMetricsTests.test_space_shape_and_encoding) ... ok
+test_validation_is_not_mutating (test_space_metrics.SpaceMetricsTests.test_validation_is_not_mutating) ... ok
+test_week_one_exact_schedule_and_inventory (test_space_metrics.SpaceMetricsTests.test_week_one_exact_schedule_and_inventory) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.175s
+
+OK
+
+This is a unit-fixture check, not a benchmark, simulation, model-comparison result,
+or recovery of original v7 test logs. It does not validate the other modules.

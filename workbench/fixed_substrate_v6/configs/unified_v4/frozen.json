@@ -1,0 +1,108 @@
+{
+  "created_at": "2026-09-20T03:30:23.913624+00:00",
+  "code_hash": "4d34c63b1353e02e8fdb60a21b2c31321b013bc1b7331ca0b0539a034203725b",
+  "selected_method": "role_mix_qlog",
+  "selected_override": {},
+  "development_candidates": [
+    {
+      "stage": "role_development",
+      "key": "dft/role_mix_qlog",
+      "R": 0.1008530621740981
+    },
+    {
+      "stage": "role_development",
+      "key": "dft/role_product_qlog",
+      "R": 0.1033174957582578
+    },
+    {
+      "stage": "role_refinement",
+      "key": "dft/role_mix_qlog",
+      "R": 0.1031735251102358
+    }
+  ],
+  "selected_development_R": 0.1008530621740981,
+  "selection_rule": "Lowest development equal-task R among added DFT prototype/settings; no validation scores used. Candidate allowed to be worse than reference.",
+  "prevalidation_protocol_extension": "Add selected OHE counterpart and matched DFT EI+KB at all20starts; complete2x3factorial plus random/EI controls. Primary comparison unchanged.",
+  "validation_plan": {
+    "stage": "frozen_validation",
+    "tasks": [
+      "suzuki@0",
+      "suzuki@1",
+      "suzuki@2",
+      "aryl_amination@0",
+      "aryl_amination@1",
+      "aryl_amination@2",
+      "direct_arylation@0",
+      "direct_arylation@1",
+      "direct_arylation@2"
+    ],
+    "seeds": [
+      4000,
+      4001,
+      4002,
+      4003,
+      4004,
+      4005,
+      4006,
+      4007,
+      4008,
+      4009,
+      4010,
+      4011,
+      4012,
+      4013,
+      4014,
+      4015,
+      4016,
+      4017,
+      4018,
+      4019
+    ],
+    "config": {
+      "initial_n": 15,
+      "batch_size": 15,
+      "budget": 45,
+      "allocation": "equal",
+      "block_capacity": null,
+      "fit_steps": 100,
+      "mc_samples": 64
+    },
+    "methods": [
+      {
+        "encoding": "onehot",
+        "method": "onehot_qlog"
+      },
+      {
+        "encoding": "onehot",
+        "method": "signed_qlog"
+      },
+      {
+        "encoding": "dft",
+        "method": "onehot_qlog"
+      },
+      {
+        "encoding": "dft",
+        "method": "signed_qlog"
+      },
+      {
+        "encoding": "onehot",
+        "method": "role_mix_qlog",
+        "config_override": {}
+      },
+      {
+        "encoding": "dft",
+        "method": "role_mix_qlog",
+        "config_override": {}
+      },
+      {
+        "encoding": "dft",
+        "method": "random"
+      },
+      {
+        "encoding": "dft",
+        "method": "onehot_eikb"
+      }
+    ]
+  },
+  "test_status": "37 lab tests passed"
+}

@@ -1,0 +1,24 @@
+{
+  "release": "electrode_optimizer_v3",
+  "date": "2026-09-19",
+  "default_method": "onehot_qlog",
+  "priority_candidate": "signed_qlog",
+  "new_runs": 1173,
+  "new_failures": 0,
+  "tests_passed": 28,
+  "post_benchmark_change": "Explicit optional confirmation-rule API; default behavior unchanged. Regression tests passed.",
+  "files": {
+    "lab_opt/space.py": "6728c3915678b0f4bdb6b3fce3d15bd824c918638dce8000dfbeee35c6a66f79",
+    "lab_opt/__init__.py": "f61c2ebf14ced3e173933976cb15e11d24669d39f1a4eb3746695a0ccb599f8b",
+    "lab_opt/datasets.py": "8dfa223ba1ddcb47de7ff24fef88ae801c1402d1b085fa02dbcadde484aef3b1",
+    "lab_opt/optimizer.py": "4ecd1aae9999bf5787090fbbd3fb454fba87293a81c0e9a9fcd27bd898491dee",
+    "lab_opt/models.py": "ca453cd3396f0c72ccd84c7711eff9e65f69a1fc506309a427d2602722a86a2d",
+    "lab_opt/material_kernels.py": "8b1b0135ea51d31b6ede8d86d6e724ffab003a44639e86bf6fafff177245d383",
+    "lab_opt/benchmark.py": "9c6d2275655747ea85cb9efc100f347a88d8a00fd65274fdc56cff89f0566e2e",
+    "lab_opt/protocol.py": "e422bf6898de79fec9931be52b361ec05dce62a2107182c3125ef15c2307551d",
+    "lab_opt/cli.py": "4deba9edf7f4464f7546affdcdf5a54f051fd831ace9c420f503302385143b65",
+    "configs/structure_v3_confirmation_guard.json": "26e2fd676c3c5d22c318002f9a388d7e690eccb97e062e83ac306be164dea0e6",
+    "configs/structure_v3_selection.json": "c91deaf0e4c0f37603b56d3aa784f6ff2b4d7726a4e9d188cb4674903dfcde57",
+    "configs/structure_v3_plan.json": "e6adbbec775cca6daba5bfc6deec01038d1c64c2c2aedf965bed0a923ac5c011"
+  }
+}

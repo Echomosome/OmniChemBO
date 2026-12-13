@@ -1,0 +1,16 @@
+{
+  "mode": "models",
+  "models": ["random", "ordinary", "signed", "role_mix"],
+  "model": "ordinary",
+  "initialization": "coverage_maximin",
+  "initial_n": 12,
+  "batch_size": 15,
+  "rounds": 4,
+  "seeds": [6100, 6101, 6102, 6103, 6104, 6105, 6106, 6107, 6108, 6109],
+  "fit_steps": 60,
+  "mc_samples": 128,
+  "policy": "curve_nehvi",
+  "domain": "free",
+  "settings": {},
+  "max_seconds_per_run": 3600
+}

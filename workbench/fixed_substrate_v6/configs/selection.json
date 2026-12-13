@@ -1,0 +1,58 @@
+{
+  "default_method": "nature_ohe",
+  "selected_fusion": "fusion_rank",
+  "strong_reference": "nature_ohe",
+  "fusion_adopted": false,
+  "primary_pair_failures": 0,
+  "frozen_code_hash": "439edeebb8b0a75fe9edb00f2829d110367157c5709f5ced9ef289475e037060",
+  "reason": "Fusion did not pass all prespecified adoption criteria; retained the preselected existing reference",
+  "adoption_comparison": {
+    "candidate": "fusion_rank",
+    "baseline": "nature_ohe",
+    "n_pairs": 50,
+    "tasks": [
+      "arylation"
+    ],
+    "bootstrap_repeats": 10000,
+    "bootstrap_seed": 7291,
+    "interpretation": "Paired seed blocks preserve cross-task common-seed coupling. Conditional on these fixed tasks; not a CI across unseen reaction families.",
+    "R": {
+      "candidate_mean": 0.1784693333333333,
+      "baseline_mean": 0.16541966666666666,
+      "difference": 0.013049666666666654,
+      "difference_ci95": [
+        -0.014458441666666693,
+        0.03979854166666663
+      ],
+      "relative_improvement_pct": -7.888824182533716,
+      "relative_improvement_ci95_pct": [
+        -26.81044665604713,
+        7.762450258587224
+      ]
+    },
+    "final_gap_pp": {
+      "candidate_mean": 5.1232,
+      "baseline_mean": 3.4529999999999994,
+      "difference": 1.6702000000000004,
+      "difference_ci95": [
+        -0.3856299999999993,
+        3.802874999999998
+      ]
+    },
+    "success_5pp": {
+      "candidate_mean": 0.64,
+      "baseline_mean": 0.78,
+      "difference": -0.14,
+      "difference_ci95": [
+        -0.2799999999999999,
+        0.0
+      ]
+    },
+    "pair_win_tie_loss": {
+      "win": 21,
+      "tie": 0,
+      "loss": 29
+    }
+  },
+  "scope": "Offline initialization robustness on one unseen reaction family, not proof for the planned electrosynthesis"
+}

@@ -1,0 +1,11 @@
+{
+  "basis": "108 completed matched development replays; DFT ordinary R0.08891, DFT signed0.09369, OHE ordinary0.09056. Signed did not improve discovery. DFT16-28 dimensions versus15 initial observations.",
+  "hypothesis": "Reduce lengthscales to one per molecular role; RMS block distance avoids descriptor-count weighting. Compare product only versus learned mean-additive/product mixture.",
+  "prespecified_candidates": [
+    "role_product_qlog",
+    "role_mix_qlog"
+  ],
+  "fit": "Same output/noise priors,100 Adam steps,64MC. Role lengthscale0.5 Gamma(3,6); mixture sigmoid gate0 N(0,1.5).",
+  "attribution_limit": "Role metric, tied scales and local prior change together versus ARD baseline; cannot isolate each contribution. Product versus mixture isolates mixture.",
+  "ancestry": "Earlier FactorKernel used main+pairwise with fixed half weights. This reuses standard compositional GP ideas with RMS role distances and product/learned-mixture choices; not a novel GP invention."
+}

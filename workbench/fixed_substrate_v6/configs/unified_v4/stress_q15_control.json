@@ -1,0 +1,39 @@
+{
+  "stage": "stress_q15_control",
+  "tasks": [
+    "suzuki@2",
+    "aryl_amination@2",
+    "direct_arylation@2"
+  ],
+  "seeds": [
+    5000,
+    5001,
+    5002,
+    5003,
+    5004
+  ],
+  "config": {
+    "initial_n": 15,
+    "batch_size": 15,
+    "budget": 45,
+    "allocation": "equal",
+    "block_capacity": null,
+    "fit_steps": 100,
+    "mc_samples": 64
+  },
+  "methods": [
+    {
+      "encoding": "dft",
+      "method": "onehot_qlog"
+    },
+    {
+      "encoding": "dft",
+      "method": "signed_qlog"
+    },
+    {
+      "encoding": "dft",
+      "method": "role_mix_qlog",
+      "config_override": {}
+    }
+  ]
+}

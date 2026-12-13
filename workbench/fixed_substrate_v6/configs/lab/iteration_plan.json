@@ -1,0 +1,39 @@
+{
+  "iteration": "local_length_prior",
+  "status": "proposed_before_running",
+  "motivation": "On independent synthetic seed 2, fitted length scales remain about 5-7 on a [0,1] domain and residual variation goes into noise. This suggests oversmoothing; it does not prove that the kernel family is wrong.",
+  "change": {
+    "lengthscale_initial": 0.5,
+    "lengthscale_Gamma_shape": 3,
+    "lengthscale_Gamma_rate": 6
+  },
+  "unchanged": [
+    "output/noise priors",
+    "Adam learning rate",
+    "training steps",
+    "batch/acquisition/protocol",
+    "all observed data only"
+  ],
+  "comparisons": [
+    "onehot_qlog",
+    "independent_qlog",
+    "shared_qlog"
+  ],
+  "tasks": [
+    "synthetic:shared",
+    "synthetic:opposed",
+    "synthetic:independent",
+    "synthetic:cliff",
+    "public:direct_arylation",
+    "public:suzuki",
+    "public:aryl_amination"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "interpretation": "Development iteration; same tasks used to diagnose weakness; no heldout claim; retain both successes and regressions"
+}

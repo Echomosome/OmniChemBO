@@ -1,0 +1,19 @@
+{
+  "reference": "nature_ohe",
+  "fusion": "fusion_rank",
+  "best_single_model_control": "gp_pool_qnei",
+  "fusion_parent_control": "fusion_adaptive",
+  "additional_methods": [
+    "nature_dft",
+    "gp_qlog_dft",
+    "nature_ohe",
+    "gp_qlog",
+    "gp_pool_qnei",
+    "fusion_adaptive",
+    "random"
+  ],
+  "reference_validation_R": 0.0916026412191673,
+  "fusion_validation_R": 0.098500954951238,
+  "selection_basis": "Minimum equal-task validation R in prespecified reference and fusion pools; no failures. Selected controls are descriptive, not alternative holdout adoption candidates.",
+  "holdout_results_exist_before_selection": false
+}

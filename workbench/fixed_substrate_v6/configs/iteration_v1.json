@@ -1,0 +1,58 @@
+{
+  "created_after": "screen_v0: 420 completed runs, 0 failures",
+  "raw_gp_reference_R": 0.08543,
+  "best_initial_fusion_R": 0.0907,
+  "hypotheses": [
+    {
+      "methods": [
+        "rf_ucb_v1"
+      ],
+      "reason": "Tree Gaussian-EI policies underperformed GP; try mean plus ensemble uncertainty with batch diversity."
+    },
+    {
+      "methods": [
+        "tabpfn_exact4",
+        "tabpfn_exact2"
+      ],
+      "reason": "Use TabPFN native non-Gaussian EI; isolate estimator count and computational tradeoff."
+    },
+    {
+      "methods": [
+        "gp_gibbon"
+      ],
+      "reason": "Add an existing information-based strong reference before final superiority assessment."
+    },
+    {
+      "methods": [
+        "gp_marginal_ei",
+        "gp_pool_qnei",
+        "structured_rollout",
+        "fusion_gp_uniform",
+        "fusion_gp_adaptive"
+      ],
+      "reason": "Separate predictor, component count, weighting and batch-policy effects."
+    },
+    {
+      "methods": [
+        "fusion_rank"
+      ],
+      "reason": "Test acquisition rank fusion against raw EI magnitude fusion."
+    },
+    {
+      "methods": [
+        "fusion_pool_qnei",
+        "fusion_budget",
+        "fusion_budget_fast"
+      ],
+      "reason": "Joint batch covariance; use rollout only after initial information and while future budget remains; test weight adaptation rate."
+    },
+    {
+      "methods": [
+        "tabpfn_fusion_cascade"
+      ],
+      "reason": "Use fast predictors to shortlist 192 conditions, then native TabPFN EI rank fusion. Preserve exploration in the shortlist."
+    }
+  ],
+  "unchanged_baselines": "Nature prior/encoding/EI/KB core unchanged; condition-only DFT caching is a performance optimization.",
+  "holdout_used": false
+}

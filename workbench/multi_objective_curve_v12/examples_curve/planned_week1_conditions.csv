@@ -1,0 +1,13 @@
+﻿recipe_id,electrode,current_density,tempol,acn_fraction,temperature,tbaoac
+curve_0162,Graphite,11,20,30,50,1.0
+curve_0702,Ni,11,20,30,50,1.0
+curve_1242,Sn,11,20,30,50,1.0
+curve_1782,Mg,11,20,30,50,1.0
+curve_0270,Graphite,14,20,30,50,1.0
+curve_0810,Ni,14,20,30,50,1.0
+curve_1350,Sn,14,20,30,50,1.0
+curve_1890,Mg,14,20,30,50,1.0
+curve_0378,Graphite,17,20,30,50,1.0
+curve_0918,Ni,17,20,30,50,1.0
+curve_1458,Sn,17,20,30,50,1.0
+curve_1998,Mg,17,20,30,50,1.0

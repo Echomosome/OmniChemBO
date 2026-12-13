@@ -1,0 +1,56 @@
+{
+  "created_before_development": true,
+  "goal": "Separate encoding from surrogate changes under fixed candidates, fit and acquisition. Optimize at most two added compact GP prototypes using development only.",
+  "encoding": "Pure DFT descriptor matrix for ordinary GP. Structure GP same matrix plus known group index, never ordinal distance. OHE structure now also uses full X; not identical to v3 signed input.",
+  "preprocessing": "All known candidate features allowed; no outcomes. Legacy Nature descriptor preprocessing on window; pure DFT does not imply exact original-paper reproduction.",
+  "primary": "One new optimized DFT candidate selected by development equal-task R; compare with pure DFT ordinary GP qLogNEI.",
+  "candidate_selection": "Pick lowest equal-task R among added DFT candidates, independent of whether it beats baseline. Freeze before validation. No validation-driven retuning.",
+  "validation_tasks": [
+    "suzuki@0",
+    "suzuki@1",
+    "suzuki@2",
+    "aryl_amination@0",
+    "aryl_amination@1",
+    "aryl_amination@2",
+    "direct_arylation@0",
+    "direct_arylation@1",
+    "direct_arylation@2"
+  ],
+  "validation_seeds": [
+    4000,
+    4001,
+    4002,
+    4003,
+    4004,
+    4005,
+    4006,
+    4007,
+    4008,
+    4009,
+    4010,
+    4011,
+    4012,
+    4013,
+    4014,
+    4015,
+    4016,
+    4017,
+    4018,
+    4019
+  ],
+  "validation_methods": "Four encoding x GP factorial cells, one optimized DFT candidate, random control. qLogNEI is common acquisition.",
+  "adoption": {
+    "relative_R_reduction_min": 0.05,
+    "primary_paired_95CI_upper_below_zero": true,
+    "final_gap_degradation_max_pp": 1.0,
+    "no_run_failures": true
+  },
+  "statistics": "20,000 bootstrap seed blocks preserving all nine windows and method pairs; equal-task mean. Other factorial effects descriptive, not multiplicity-adjusted discovery claims.",
+  "stress": "After freeze: q=5 with initial15 budget45, and extra noiseSD5pp driftSD3pp, seeds5000-5004, three @2 windows. Compare ordinary DFT, signed DFT, selected optimized DFT. Shared checkpoints15/30/45.",
+  "limitations": [
+    "All families historically used; windows overlap; new seeds not new chemistry",
+    "No labels pretraining; no true electrode descriptor dataset",
+    "15/15/45 has only two model-driven batches; stress adds feedback rounds",
+    "No claimed qLogNEI invention or original Nature bitwise reproduction"
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "repository": "https://github.com/b-shields/edbo",
+  "commit": "9b41eac3f6d9e520547702fd5b0c7ef6441625a4",
+  "files": [
+    {
+      "source": "https://raw.githubusercontent.com/b-shields/edbo/9b41eac3f6d9e520547702fd5b0c7ef6441625a4/experiments/data/suzuki/experiment_index.csv",
+      "file": "data/raw/suzuki/experiment_index.csv",
+      "bytes": 582814,
+      "sha256": "cc1abd59e4f5f8f87721155bbdde7c6dcf95ff14d66484ca9e71c17c001c9768"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/b-shields/edbo/9b41eac3f6d9e520547702fd5b0c7ef6441625a4/experiments/data/suzuki/electrophile_dft.csv",
+      "file": "data/raw/suzuki/electrophile_dft.csv",
+      "bytes": 17522,
+      "sha256": "690df8016d5c7d04466978ea82ed0c81e3ac23514f91a144015d2a3d3caed4f4"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/b-shields/edbo/9b41eac3f6d9e520547702fd5b0c7ef6441625a4/experiments/data/suzuki/nucleophile_dft.csv",
+      "file": "data/raw/suzuki/nucleophile_dft.csv",
+      "bytes": 22074,
+      "sha256": "59ec515157cb420251c7cd9a1fefce0cf362fb247e50007a94e6a47e3a0965d8"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/b-shields/edbo/9b41eac3f6d9e520547702fd5b0c7ef6441625a4/experiments/data/suzuki/base_dft.csv",
+      "file": "data/raw/suzuki/base_dft.csv",
+      "bytes": 12447,
+      "sha256": "73f792e6f50f80d36e6652b8f0769fcef50181256a72cf1fb02cb2b6c0e15c35"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/b-shields/edbo/9b41eac3f6d9e520547702fd5b0c7ef6441625a4/experiments/data/suzuki/ligand-boltzmann_dft.csv",
+      "file": "data/raw/suzuki/ligand-boltzmann_dft.csv",
+      "bytes": 78897,
+      "sha256": "5db47c12fd99ed799557d6c11b3dc57df05c651b25a0acb4a174fb89c940b39b"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/b-shields/edbo/9b41eac3f6d9e520547702fd5b0c7ef6441625a4/experiments/data/suzuki/solvent_dft.csv",
+      "file": "data/raw/suzuki/solvent_dft.csv",
+      "bytes": 8767,
+      "sha256": "7d98be0588eda4e7b3ee2e4c3dab8fb6a12bc7ba6b5d41ff9dd04e336303916a"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/b-shields/edbo/9b41eac3f6d9e520547702fd5b0c7ef6441625a4/experiments/data/aryl_amination/experiment_index.csv",
+      "file": "data/raw/aryl_amination/experiment_index.csv",
+      "bytes": 588807,
+      "sha256": "88e47ff4ebcd1dac2316eef39813e56933823e05b70a30101d0a2d4edd89c485"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/b-shields/edbo/9b41eac3f6d9e520547702fd5b0c7ef6441625a4/experiments/data/aryl_amination/aryl_halide_dft.csv",
+      "file": "data/raw/aryl_amination/aryl_halide_dft.csv",
+      "bytes": 59751,
+      "sha256": "773a82bd389bb874e12b22c05c62ac53e2fbfb6e92c9a367062a903425b21e0f"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/b-shields/edbo/9b41eac3f6d9e520547702fd5b0c7ef6441625a4/experiments/data/aryl_amination/additive_dft.csv",
+      "file": "data/raw/aryl_amination/additive_dft.csv",
+      "bytes": 46809,
+      "sha256": "40936f9bd2b72db1a4382be9f1389e9b432396cf866d1947e7194071ada54012"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/b-shields/edbo/9b41eac3f6d9e520547702fd5b0c7ef6441625a4/experiments/data/aryl_amination/base_dft.csv",
+      "file": "data/raw/aryl_amination/base_dft.csv",
+      "bytes": 7190,
+      "sha256": "b10862d3bc004fedf4b75554b9fb75b7a581507b53bf21abe53567fa202d7165"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/b-shields/edbo/9b41eac3f6d9e520547702fd5b0c7ef6441625a4/experiments/data/aryl_amination/ligand-Pd(0)_dft.csv",
+      "file": "data/raw/aryl_amination/ligand-Pd(0)_dft.csv",
+      "bytes": 59427,
+      "sha256": "91ceb0f5fa028b928b9db98904926c841a0290436125935bcc9157cfa60588f7"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/b-shields/edbo/9b41eac3f6d9e520547702fd5b0c7ef6441625a4/experiments/data/direct_arylation/experiment_index.csv",
+      "file": "data/raw/direct_arylation/experiment_index.csv",
+      "bytes": 169936,
+      "sha256": "2e07b31fdc537098feb11cbf53dacdbaeffcb946b565144d77edaeb8d97bddfd"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/b-shields/edbo/9b41eac3f6d9e520547702fd5b0c7ef6441625a4/experiments/data/direct_arylation/base_dft.csv",
+      "file": "data/raw/direct_arylation/base_dft.csv",
+      "bytes": 18199,
+      "sha256": "a8102cbe2120a4bfd8ffdbc38d430f8b3bdac9296d741e498f17bb4ac2423c07"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/b-shields/edbo/9b41eac3f6d9e520547702fd5b0c7ef6441625a4/experiments/data/direct_arylation/ligand-boltzmann_dft.csv",
+      "file": "data/raw/direct_arylation/ligand-boltzmann_dft.csv",
+      "bytes": 310132,
+      "sha256": "d3faa322224601f438743ca13dc97c88e7648de7976ffb9539363b4db974ab8b"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/b-shields/edbo/9b41eac3f6d9e520547702fd5b0c7ef6441625a4/experiments/data/direct_arylation/solvent_dft.csv",
+      "file": "data/raw/direct_arylation/solvent_dft.csv",
+      "bytes": 7773,
+      "sha256": "e07a83d3f6fe32a289d9abf824aa5cf66fda4b8938da4920af82f5826dab5163"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/b-shields/edbo/9b41eac3f6d9e520547702fd5b0c7ef6441625a4/LICENSE",
+      "file": "references/edbo/LICENSE",
+      "bytes": 1076,
+      "sha256": "db506972f6147aba1b74a7dd0983fbd01cc64dd133a40536913ff4720f6b7b8d"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/b-shields/edbo/9b41eac3f6d9e520547702fd5b0c7ef6441625a4/edbo/base_models.py",
+      "file": "references/edbo/edbo/base_models.py",
+      "bytes": 6202,
+      "sha256": "b539ebd0026ca6c7dda5679a847f3f9d76f653e8e73a8fadd3b05ca639db4fbb"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/b-shields/edbo/9b41eac3f6d9e520547702fd5b0c7ef6441625a4/edbo/models.py",
+      "file": "references/edbo/edbo/models.py",
+      "bytes": 21717,
+      "sha256": "3c7001f130d92327378373ac83be75c6571315d23083c5ff8036b4fff17ade97"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/b-shields/edbo/9b41eac3f6d9e520547702fd5b0c7ef6441625a4/edbo/opt_utils.py",
+      "file": "references/edbo/edbo/opt_utils.py",
+      "bytes": 3312,
+      "sha256": "5bbe54714a66042e45ca40ef0faf557b8517a591e39a62077762e17cd4ccc584"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/b-shields/edbo/9b41eac3f6d9e520547702fd5b0c7ef6441625a4/edbo/acq_func.py",
+      "file": "references/edbo/edbo/acq_func.py",
+      "bytes": 27108,
+      "sha256": "d282059cd452310f5f04ed6b0f009f65b5376c7f12b4d556616212e2d1a6f12e"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/b-shields/edbo/9b41eac3f6d9e520547702fd5b0c7ef6441625a4/edbo/math_utils.py",
+      "file": "references/edbo/edbo/math_utils.py",
+      "bytes": 2606,
+      "sha256": "1c88937e1de8fdad1607289fe14e15d91a275d5d0dd8c224a6025f158b2d24d8"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/b-shields/edbo/9b41eac3f6d9e520547702fd5b0c7ef6441625a4/edbo/utils.py",
+      "file": "references/edbo/edbo/utils.py",
+      "bytes": 9392,
+      "sha256": "f6e1926c0292f6be360e60ac51b0b4e5fe2bc0031c8e39901dabe947fe76a16b"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/b-shields/edbo/9b41eac3f6d9e520547702fd5b0c7ef6441625a4/edbo/pd_utils.py",
+      "file": "references/edbo/edbo/pd_utils.py",
+      "bytes": 7508,
+      "sha256": "c135d623711893870cd74781e56ca86ba78727dc4c80a72881331143997b9c64"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/b-shields/edbo/9b41eac3f6d9e520547702fd5b0c7ef6441625a4/edbo/feature_utils.py",
+      "file": "references/edbo/edbo/feature_utils.py",
+      "bytes": 16458,
+      "sha256": "904ce626b0f9764b666122a8304bc812fbb93efa2e659c73646328382432e17f"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/b-shields/edbo/9b41eac3f6d9e520547702fd5b0c7ef6441625a4/edbo/bro.py",
+      "file": "references/edbo/edbo/bro.py",
+      "bytes": 36990,
+      "sha256": "a7eb30da1a6db197024cb13b6dc7dd398cb9baa49631059877ee923413b446a0"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/b-shields/edbo/9b41eac3f6d9e520547702fd5b0c7ef6441625a4/edbo/init_scheme.py",
+      "file": "references/edbo/edbo/init_scheme.py",
+      "bytes": 11651,
+      "sha256": "a983ceae26be5b6b0113b58078c720eb03b061c9dbc6a080beaf6fd6a1cf2aea"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/b-shields/edbo/9b41eac3f6d9e520547702fd5b0c7ef6441625a4/experiments/data_loader.py",
+      "file": "references/edbo/experiments/data_loader.py",
+      "bytes": 11413,
+      "sha256": "3473f1adf7f8e655150ac2bb5dec874c79dc56fc11fc6e169881b78f27b20445"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/b-shields/edbo/9b41eac3f6d9e520547702fd5b0c7ef6441625a4/experiments/edbo_demo_and_simulations.ipynb",
+      "file": "references/edbo/experiments/edbo_demo_and_simulations.ipynb",
+      "bytes": 1453008,
+      "sha256": "91402b533267801c1adab284f13f45c3ca5a43e5d85fe46ddaa454e2e0aff697"
+    }
+  ],
+  "note": "Overlapping science_experiment_index is not counted again."
+}

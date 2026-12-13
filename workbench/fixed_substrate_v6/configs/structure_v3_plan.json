@@ -1,0 +1,62 @@
+{
+  "version": 3,
+  "hypotheses": [
+    "material intercepts reduce false smoothness across different yield baselines",
+    "one total variance and a learned gate avoid forcing both shared and private variances large",
+    "signed low-rank category correlation permits opposite trends without an ordinal material metric"
+  ],
+  "screen_methods": [
+    "onehot_qlog",
+    "shared_qlog",
+    "offset_shared_qlog",
+    "gated_qlog",
+    "signed_qlog",
+    "signed_smooth_qlog"
+  ],
+  "development_seeds": [
+    0,
+    1,
+    2
+  ],
+  "public_windows": [
+    0,
+    1,
+    2
+  ],
+  "families": [
+    "direct_arylation",
+    "suzuki",
+    "aryl_amination"
+  ],
+  "protocol": "nonlead_equal15",
+  "selection": "Select at most two new variants by equal-task mean R; inspect terminal recommendation gap as secondary outcome. Freeze before fresh starts. Keep all screened variants/results.",
+  "validation_seeds": [
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019
+  ],
+  "adoption_rule": {
+    "relative_R_reduction_min": 0.05,
+    "paired_seed_block_CI_upper_below_zero": true,
+    "recommendation_gap_degradation_max_pp": 1.0,
+    "run_failures": 0
+  },
+  "statistics": "Resample seed blocks preserving all task/method pairs; two candidate comparisons use 97.5% percentile intervals as exploratory family-wise protection. New starts on existing families are not external reaction validation."
+}

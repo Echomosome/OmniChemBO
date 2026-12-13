@@ -1,0 +1,26 @@
+{
+  "0": [
+    "Base_SMILES__base_number_of_atoms",
+    "Base_SMILES__base_dipole",
+    "Base_SMILES__base_electronic_spatial_extent",
+    "Base_SMILES__base_homo_energy",
+    "Base_SMILES__base_ES4_osc_strength",
+    "Base_SMILES__base_ES9_osc_strength"
+  ],
+  "1": [
+    "Ligand_SMILES__ligand_number_of_atoms_MING",
+    "Ligand_SMILES__ligand_dipole_MING",
+    "Ligand_SMILES__ligand_homo_energy_MING",
+    "Ligand_SMILES__ligand_ES1_osc_strength_MING",
+    "Ligand_SMILES__ligand_ES3_osc_strength_MAXG",
+    "Ligand_SMILES__ligand_atom1_APT_charge_MAXG",
+    "Ligand_SMILES__ligand_atom3_NMR_anisotropy_MAXG",
+    "Ligand_SMILES__ligand_atom4_NPA_core_MAXG"
+  ],
+  "2": [
+    "Concentration"
+  ],
+  "3": [
+    "Temp_C"
+  ]
+}

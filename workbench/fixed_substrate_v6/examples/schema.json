@@ -1,0 +1,14 @@
+{
+  "current_mA": {
+    "type": "numeric"
+  },
+  "time_h": {
+    "type": "numeric"
+  },
+  "MeCN_fraction": {
+    "type": "numeric"
+  },
+  "TEMPOL_mol_pct": {
+    "type": "numeric"
+  }
+}

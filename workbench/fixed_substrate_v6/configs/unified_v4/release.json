@@ -1,0 +1,18 @@
+{
+  "version": 4,
+  "source_hash": "4d34c63b1353e02e8fdb60a21b2c31321b013bc1b7331ca0b0539a034203725b",
+  "frozen_source_hash": "4d34c63b1353e02e8fdb60a21b2c31321b013bc1b7331ca0b0539a034203725b",
+  "new_replays": 1791,
+  "failures": 0,
+  "lab_tests_passed": 37,
+  "cli_smoke_passed": true,
+  "development_selection": "role_mix_qlog/local",
+  "primary_passed": true,
+  "public_dft_primary_candidate": "role_mix_qlog",
+  "public_dft_lowest_mean_R": "signed_qlog",
+  "signed_vs_role_interval_crosses_zero": true,
+  "real_electrochemistry_default": "onehot_qlog (requires actual descriptor design before DFT deployment)",
+  "runtime": "Linux CPU; Windows not tested",
+  "historical_records_retained": true,
+  "claims": "Known reaction families and overlapping windows; not external chemistry validation; not full Nature reproduction"
+}

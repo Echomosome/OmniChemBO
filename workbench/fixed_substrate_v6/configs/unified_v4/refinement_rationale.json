@@ -1,0 +1,6 @@
+{
+  "created_before_validation": true,
+  "basis": "Role-mix local learns lengthscales about0.3-0.4 in example and improves identification but DFT discovery R0.10085 is worse than0.08891 baseline. Product is task-dependent.",
+  "change": "One targeted hyperparameter refinement of existing role_mix prototype only: initial length0.5 to1.5; Gamma(3,6) to Gamma(3,2), all else unchanged. Compare OHE and DFT on same development IDs.",
+  "selection": "Choose minimum development R across DFT role_product/local, role_mix/local, role_mix/smooth. No more prototypes or hyperparameter trials before validation."
+}

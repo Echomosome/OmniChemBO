@@ -1,0 +1,9 @@
+{
+  "id": "dft_role_mix_qlog",
+  "name": "DFT / 描述符 · 组分混合核 · qLogNEI",
+  "backend": "unified",
+  "method": "role_mix_qlog",
+  "encoding": "dft",
+  "settings": {},
+  "version": 1
+}

@@ -1,0 +1,6 @@
+{
+  "role": "descriptive audit, no model or adoption rule changes",
+  "reason": "The q5 stress uses seeds5000-5004, different from main validation. Add q15 noiseless on identical tasks and seeds before interpreting batch-size differences. Also report signed vs role and role vs EI post hoc, without replacing primary comparison.",
+  "new_replays": 45,
+  "source_and_candidate_frozen": true
+}

@@ -1,0 +1,81 @@
+{
+  "stage": "frozen_validation",
+  "tasks": [
+    "suzuki@0",
+    "suzuki@1",
+    "suzuki@2",
+    "aryl_amination@0",
+    "aryl_amination@1",
+    "aryl_amination@2",
+    "direct_arylation@0",
+    "direct_arylation@1",
+    "direct_arylation@2"
+  ],
+  "seeds": [
+    4000,
+    4001,
+    4002,
+    4003,
+    4004,
+    4005,
+    4006,
+    4007,
+    4008,
+    4009,
+    4010,
+    4011,
+    4012,
+    4013,
+    4014,
+    4015,
+    4016,
+    4017,
+    4018,
+    4019
+  ],
+  "config": {
+    "initial_n": 15,
+    "batch_size": 15,
+    "budget": 45,
+    "allocation": "equal",
+    "block_capacity": null,
+    "fit_steps": 100,
+    "mc_samples": 64
+  },
+  "methods": [
+    {
+      "encoding": "onehot",
+      "method": "onehot_qlog"
+    },
+    {
+      "encoding": "onehot",
+      "method": "signed_qlog"
+    },
+    {
+      "encoding": "dft",
+      "method": "onehot_qlog"
+    },
+    {
+      "encoding": "dft",
+      "method": "signed_qlog"
+    },
+    {
+      "encoding": "onehot",
+      "method": "role_mix_qlog",
+      "config_override": {}
+    },
+    {
+      "encoding": "dft",
+      "method": "role_mix_qlog",
+      "config_override": {}
+    },
+    {
+      "encoding": "dft",
+      "method": "random"
+    },
+    {
+      "encoding": "dft",
+      "method": "onehot_eikb"
+    }
+  ]
+}

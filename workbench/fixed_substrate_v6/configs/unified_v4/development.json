@@ -1,0 +1,51 @@
+{
+  "stage": "development_factorial",
+  "tasks": [
+    "suzuki@0",
+    "suzuki@1",
+    "aryl_amination@0",
+    "aryl_amination@1",
+    "direct_arylation@0",
+    "direct_arylation@1"
+  ],
+  "seeds": [
+    3000,
+    3001,
+    3002
+  ],
+  "config": {
+    "initial_n": 15,
+    "batch_size": 15,
+    "budget": 45,
+    "allocation": "equal",
+    "block_capacity": null,
+    "fit_steps": 100,
+    "mc_samples": 64
+  },
+  "methods": [
+    {
+      "encoding": "onehot",
+      "method": "onehot_qlog"
+    },
+    {
+      "encoding": "onehot",
+      "method": "signed_qlog"
+    },
+    {
+      "encoding": "dft",
+      "method": "onehot_qlog"
+    },
+    {
+      "encoding": "dft",
+      "method": "signed_qlog"
+    },
+    {
+      "encoding": "dft",
+      "method": "onehot_eikb"
+    },
+    {
+      "encoding": "dft",
+      "method": "random"
+    }
+  ]
+}
