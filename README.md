@@ -17,12 +17,18 @@
 
 ## Overview
 
-**OmniChemBO** brings together two interactive **Streamlit Bayesian optimization workbenches** and **10 reproducible public benchmark suites** designed to answer practical questions faced in real small-budget chemical reaction optimization:
+**OmniChemBO** provides a **single unified Streamlit visualization platform (`app.py`)** that integrates every surrogate model, acquisition policy, interactive reaction optimization workbench, and all **10 reproducible public benchmark suites** into one application window — designed to answer practical questions faced in real small-budget chemical reaction optimization:
 
-1. **Interactive Visualization Workbenches (`workbench/`)**
-   - **Fixed-Substrate SMBO Workbench (`workbench/fixed_substrate_v6/`)**: 6-page Streamlit web platform supporting Ordinary Matérn 5/2 GP, Role-Mix Component GP, and Signed GP; one-hot and DFT encodings; `EI + Kriging Believer` and `qLogNEI`; `K-means` / `Random` shared initialization; interactive batch replay; CSV import/export workflows; and custom model plugins (`model_plugins/`).
-   - **Whole-Curve Multi-Objective GP Workbench (`workbench/multi_objective_curve_v12/`)**: Research workbench comparing Ordinary, Role-Mix, Signed, and Joint-Time GPs with whole-curve `MC-NEHVI`, BoTorch `qLogNEHVI`, and endpoint `qLogNEI` on synthetic kinetic trajectory pre-benchmarks.
-2. **Large-Scale Public Robustness & Surrogate Benchmarks (`benchmarks/01`–`10`)**
+1. **Unified Application Window (`streamlit run app.py` · `omnichembo_ui/`)**
+   - **Overview & Model Registry**: Interactive catalog of all 7 surrogates, 7 acquisitions, 10 benchmark suites, runtime engine status, and live headline figures.
+   - **Live BO & Noise Playground**: Run live paired closed-loop optimizations directly on any of the **28 public EDBO tasks** comparing Ordinary Matérn 5/2 GP, Role-Mix Component GP, Cross-Substrate Pretrained MLP/Ridge Priors (fixed $\alpha=0.5 / 1.0$ & empirical-Bayes adaptive $\hat\alpha$), Direct Small-Data MLPs (fixed & refit hidden), and Random baselines under customizable label-noise pulses and 5 flagged-batch remediation policies.
+   - **Noise & Remediation Benchmark Explorer (`Suites 01–05`)**: Interactive Plotly 10-level $\times$ 7-week noise gradient heatmap, 32-seed full-factorial paired CI forest plots, timing asymmetry curves, and 70-scenario flagged-batch remediation comparisons.
+   - **Surrogates & Transfer Benchmark Explorer (`Suites 06–10`)**: Exploitation–exploration top-5% overlap decomposition, Direct MLP vs. GP grids, EDBO adaptive $\hat\alpha$ trajectories, and a searchable **418-substrate External Amide HTE negative-transfer scatter explorer**.
+   - **Fixed-Substrate SMBO Campaign Studio (`v6`)**: Integrated human-in-the-loop recommendation loop (CSV feedback upload, posterior uncertainty bars, built-in Ordinary / Role-Mix / Signed GP BoTorch & fast SciPy engines, plus `model_plugins/` adapter contract).
+   - **Whole-Curve Multi-Objective Studio (`v12`)**: Interactive 5-point yield–time kinetic world explorer (`fast_plateau`, `slow_high_yield`, `transient_degradation`, `induction_regime`), Pareto frontier & hypervolume regret (HVR) preview, `v7–v12` run JSON replay, and full math specifications.
+2. **Standalone Interactive Workbenches (`workbench/`)**
+   - `workbench/fixed_substrate_v6/workbench_app.py` and `workbench/multi_objective_curve_v12/workbench_v12.py` remain fully functional standalone apps for dedicated local batch jobs.
+3. **Large-Scale Public Robustness & Surrogate Benchmarks (`benchmarks/01`–`10`)**
    - Strictly evaluated on **openly licensed public datasets** (28 fixed-substrate EDBO tasks from Shields et al., *Nature* 2021; 418 held-out substrate pairs from the external amide-coupling HTE dataset of Zhang et al., *Chem. Sci.* 2025) — **zero proprietary wet-lab data included**.
    - Covers **> 4 million paired trajectories** spanning single-week Gaussian label-noise gradients, suspicious-batch remediation, acquisition function ablations, direct small-data MLP surrogates, and cross-substrate pretrained MLP mean priors with adaptive shrinkage.
 
@@ -32,15 +38,14 @@
 
 ```mermaid
 flowchart LR
-    D["Public Reaction Data<br/>EDBO 28 Tasks & Amide HTE"] --> W["Interactive Workbenches<br/>Streamlit v6 (Fixed-Substrate)<br/>& v12 (Multi-Objective Curve)"]
-    D --> B["10 Public Benchmark Suites"]
+    U["Unified Visual Platform<br/>streamlit run app.py<br/>(6 Integrated Workspaces)"]
+    D["Public Reaction Data<br/>EDBO 28 Tasks & Amide HTE 418 Pairs"] --> U
+    U --> P["Live BO & Noise Playground<br/>GP / Role-Mix / MLP / Transfer Priors"]
+    U --> W["Integrated Workbenches<br/>v6 Fixed-Substrate SMBO<br/>& v12 Whole-Curve Multi-Obj"]
+    U --> B["10 Public Benchmark Explorers"]
     B --> B1["01–05: Label Noise Timing<br/>& Batch Remediation"]
     B --> B2["06–07: Acquisition Ablations<br/>& Direct MLP vs. GP"]
     B --> B3["08–10: Pretrained MLP Mean Priors<br/>& Negative-Transfer Shrinkage"]
-    W --> M["Surrogate & Acquisition Library<br/>Matérn / Role-Mix / Signed / Joint-Time GP<br/>EI+KB / qLogNEI / qLogNEHVI / MLP"]
-    B1 --> R["Curated CSVs, Figures & Math Docs"]
-    B2 --> R
-    B3 --> R
 ```
 
 ---
@@ -92,17 +97,19 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
-### 2. Launch Interactive Streamlit Workbenches
-**Fixed-Substrate 6-Page Reaction Optimizer (`v6`)**:
+### 2. Launch the Unified Visualization Platform (Recommended)
+Launch **one unified window** integrating all models, live simulation, all 10 benchmark explorers, and both v6 & v12 studios:
 ```bash
-cd workbench/fixed_substrate_v6
-streamlit run workbench_app.py
+streamlit run app.py
 ```
 
-**Whole-Curve Multi-Objective GP Workbench (`v12`)**:
+*(Optional) Standalone legacy workbenches can still be launched directly:*
 ```bash
-cd workbench/multi_objective_curve_v12
-streamlit run workbench_v12.py
+# Fixed-Substrate SMBO Workbench (v6)
+cd workbench/fixed_substrate_v6 && streamlit run workbench_app.py
+
+# Whole-Curve Multi-Objective GP Workbench (v12)
+cd workbench/multi_objective_curve_v12 && streamlit run workbench_v12.py
 ```
 
 ### 3. Re-Run Public Benchmarks
@@ -120,8 +127,9 @@ python analyze_benchmark.py --raw rerun --out rerun_report
 python data/external_amide_hte/download_amide_hte.py
 ```
 
-### 4. Run Unit & Protocol Tests
+### 4. Run Unit, UI & Protocol Tests
 ```bash
+pytest tests/test_unified_ui.py
 pytest workbench/fixed_substrate_v6/tests_v6 workbench/fixed_substrate_v6/tests_workbench
 pytest workbench/multi_objective_curve_v12/tests_v12 workbench/multi_objective_curve_v12/tests_v12_protocol
 ```
@@ -132,6 +140,10 @@ pytest workbench/multi_objective_curve_v12/tests_v12 workbench/multi_objective_c
 
 ```text
 OmniChemBO/
+├── app.py                                 # Unified single-window Streamlit entrypoint
+├── omnichembo_ui/                         # Modular unified UI (theme, loaders, live BO sim, 6 pages)
+├── tests/
+│   └── test_unified_ui.py                 # Automated loader, simulator, BoTorch & Streamlit AppTests
 ├── README.md                              # English overview & quickstart
 ├── README_CN.md                           # Chinese overview & quickstart
 ├── LICENSE                                # MIT License

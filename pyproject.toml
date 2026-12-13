@@ -1,7 +1,7 @@
 [project]
 name = "omnichembo"
-version = "0.1.0"
-description = "Interactive Bayesian optimization workbenches, surrogate/acquisition libraries, and public noise-robustness benchmarks for chemical reaction optimization"
+version = "0.2.0"
+description = "Unified Streamlit visualization platform, Bayesian optimization workbenches, surrogate/acquisition libraries, and public noise-robustness benchmarks for chemical reaction optimization"
 readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.10"
@@ -20,6 +20,7 @@ keywords = [
 [tool.pytest.ini_options]
 addopts = "-q"
 testpaths = [
+    "tests",
     "workbench/fixed_substrate_v6/tests_v6",
     "workbench/fixed_substrate_v6/tests_workbench",
     "workbench/multi_objective_curve_v12/tests_v12",

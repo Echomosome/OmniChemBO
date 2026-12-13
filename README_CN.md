@@ -12,12 +12,18 @@
 
 ## 项目简介
 
-**OmniChemBO** 汇集了两套基于 Streamlit 构建的**交互式化学反应贝叶斯优化可视化平台**，以及 **10 个基于公开反应数据集构建的可复现理论/鲁棒性基准模块**（完全基于公开开源数据集，**不含任何未公开湿实验数据**）：
+**OmniChemBO** 在应用层提供**统一单窗口 Streamlit 可视化平台（`app.py`）**，将所有代理模型、采集函数、交互式工作台以及 **10 个基于公开反应数据集构建的可复现理论/鲁棒性基准模块**完整整合在一个窗口内（完全基于公开开源数据集，**不含任何未公开湿实验数据**）：
 
-1. **交互式可视化优化工作台（`workbench/`）**
-   - **固定底物单目标工作台（`workbench/fixed_substrate_v6/`）**：六页面 Streamlit 平台，支持普通 Matérn 5/2 GP、组分混合核（Role-Mix）GP、Signed GP；one-hot 与 DFT 描述符编码；`EI + Kriging Believer` 与 `qLogNEI`；`K-means` / `Random` 共享初始化；逐批可视化回放、CSV 条件/反馈导入导出及模型插件接口（`model_plugins/`）。
-   - **整曲线多目标工作台（`workbench/multi_objective_curve_v12/`）**：覆盖普通、组分混合、Signed 与 Joint-Time GP，并对比自定义整曲线 `MC-NEHVI`、BoTorch `qLogNEHVI` 与终点 `qLogNEI`，内置合成时间曲线预评测框架。
-2. **公开基准鲁棒性与替代模型探究套件（`benchmarks/01`–`10`）**
+1. **统一可视化应用平台（`streamlit run app.py` · `omnichembo_ui/`）**
+   - **总览与模型注册中心（Overview & Model Registry）**：集中检索 7 类代理模型、7 类采集策略、10 套公开基准与运行环境能力，动态展示核心定量结论图表。
+   - **实时 BO 与噪声补救演练场（Live BO & Noise Playground）**：直接在 **28 个 EDBO 公开反应任务** 上实时运行配对闭环仿真，同屏对比普通 Matérn 5/2 GP、Role-Mix GP、跨底物预训练 MLP/Ridge 先验（固定收缩 $\alpha=0.5/1.0$ 与自适应 $\hat\alpha$）、直接小样本 MLP（固定/重训隐层）与随机基线，支持自由注入单周/持续/系统偏移/单点异常噪声并实时对比 5 种可疑批次补救策略。
+   - **噪声鲁棒性与补救基准看板（Suites 01–05）**：交互式 10 档强度 $\times$ 7 周时机噪声热图、32 种子全因子 95% 置信区间森林图、时机不对称性曲线及 70 组可疑批次补救对比。
+   - **代理模型与跨底物迁移基准看板（Suites 06–10）**：EI 均值/方差前 5% 重合分解、直接 MLP 与 GP 对比、EDBO 自适应权重 $\hat\alpha$ 演化，以及支持 SMILES 检索的 **418 对外部酰胺 HTE 负迁移散点探索器**。
+   - **固定底物 SMBO 实战工作台（Studio v6）**：整合 `workbench/fixed_substrate_v6`，支持人机闭环推荐、CSV 回填模板导出与上传、后验均值±不确定度可视化、BoTorch（Signed / Role-Mix / Ordinary qLogNEI）与纯 SciPy 双后端无缝切换及自定义插件接口（`model_plugins/`）。
+   - **整曲线多目标 GP 工作台（Studio v12）**：整合 `workbench/multi_objective_curve_v12`，探索 4 类 5 时点（40–120 min）合成动力学世界、产率–时间 Pareto 前沿、超体积遗憾（HVR）实时预览、`v7–v12` 运行记录 JSON 回放与完整数学规范。
+2. **独立工作台入口（`workbench/`）**
+   - 保留 `workbench/fixed_substrate_v6/workbench_app.py` 与 `workbench/multi_objective_curve_v12/workbench_v12.py` 独立运行入口，兼容原有本地后台任务与测试套件。
+3. **公开基准鲁棒性与替代模型探究套件（`benchmarks/01`–`10`）**
    - 全部建立在公开开源反应数据集上：**EDBO 28 项固定底物任务**（Shields 等，*Nature* 2021，9,379 条条件）与**独立酰胺偶联高通量（HTE）数据集**（Zhang 等，*Chem. Sci.* 2025，418 对严格留出底物）。
    - 累计超过 **400 万条配对轨迹**，系统量化观测标签噪声时机、可疑批次补救、采集策略消融、直接小样本 MLP 代理以及跨底物预训练 MLP 均值先验的加速边界与负迁移风险。
 
@@ -44,10 +50,11 @@ git clone https://github.com/Echomosome/OmniChemBO.git
 cd OmniChemBO
 pip install -r requirements.txt
 
-# 启动固定底物 6 页面可视化工作台（v6）
-cd workbench/fixed_substrate_v6 && streamlit run workbench_app.py
+# 推荐：一键启动统一单窗口可视化平台（整合所有模型、实时仿真、10 套基准与 v6/v12 工作台）
+streamlit run app.py
 
-# 或启动整曲线多目标可视化工作台（v12）
+# （可选）单独启动固定底物 v6 或整曲线多目标 v12 工作台
+cd workbench/fixed_substrate_v6 && streamlit run workbench_app.py
 cd workbench/multi_objective_curve_v12 && streamlit run workbench_v12.py
 ```
 
